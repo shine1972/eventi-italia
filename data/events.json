@@ -1,23 +1,77 @@
 {
-  "updated": "2026-12-07T16:43:53.266582+00:00",
-  "count": 256,
+  "updated": "2026-12-08T16:20:00.895514+00:00",
+  "count": 316,
   "events": [
     {
-      "id": "Eventbrite-2004163411715",
-      "title": "Masterclass Dario Fabbri",
+      "id": "Eventbrite-2004816017677",
+      "title": "GIFTLANDino, Non Il Solito Regalo!",
       "description": "",
       "startDate": "",
       "endDate": null,
       "location": {
         "name": "",
-        "address": "Mon, Feb 8, 7:00 PM + altri 2",
+        "address": "sabato alle 10:00 + altri 23",
         "city": "Roma",
         "region": "Lazio",
         "province": "Roma"
       },
+      "category": "Altro",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197972737%2F3021217476755%2F1%2Foriginal.20261114-104853?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=034b5e0e893d9682fb3d10dc27811374",
+      "url": "https://www.eventbrite.it/e/giftlandino-non-il-solito-regalo-tickets-2004815850176?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2002242355785",
+      "title": "Il Regno di Babbo Natale - INGRESSO GRATUITO - magia per tutte le etÃ !",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "domani alle 09:30 + altri 33",
+        "city": "Vetralla",
+        "region": "Lazio",
+        "province": "Vetralla"
+      },
       "category": "Comunita' & Tradizioni",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197357182%2F2995009001718%2F1%2Foriginal.20261105-163459?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.107&fp-y=0.329&s=8e11367e90e353541543f057152f35b4",
-      "url": "https://www.eventbrite.com/e/biglietti-masterclass-dario-fabbri-2004163387643?aff=ebdssbcitybrowse",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194316558%2F226149691536%2F1%2Foriginal.20260924-204755?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.537&fp-y=0.619&s=3ca6aa7a50fb420f8aa827a32c0246de",
+      "url": "https://www.eventbrite.it/e/il-regno-di-babbo-natale-ingresso-gratuito-magia-per-tutte-le-eta-tickets-2002241998717?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005815983602",
+      "title": "Scuola di Magia - Laboratorio di Pozioni",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Sat, Dec 19, 2:00 PM + altri 7",
+        "city": "Terni",
+        "region": "Umbria",
+        "province": "Terni"
+      },
+      "category": "Family And Education",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199088096%2F799590877543%2F1%2Foriginal.20261202-203750?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=68c0a2a7f137a8ff2b679af0c3b167a2",
+      "url": "https://www.eventbrite.it/e/scuola-di-magia-laboratorio-di-pozioni-tickets-2005809683759?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005286831895",
+      "title": "Le orme dello Scorpione ovvero il mistero di palazzo Mauri",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Fri, Dec 18, 4:00 PM + altri 19",
+        "city": "Spoleto",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Hobby & Tempo libero",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198674043%2F1548114600903%2F1%2Foriginal.20261125-113716?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.347&s=36e1198bf7e7769de8583f6715231b01",
+      "url": "https://www.eventbrite.it/e/biglietti-le-orme-dello-scorpione-ovvero-il-mistero-di-palazzo-mauri-2005285740631?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -39,6 +93,114 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2005756515732",
+      "title": "Canto di Natale (da Charles Dickens) 2026",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Fri, Dec 18, 8:30 PM + altri 6",
+        "city": "Anagni",
+        "region": "Lazio",
+        "province": "Anagni"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199045471%2F1471235991503%2F1%2Foriginal.20261202-081812?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1440%2C720&s=581c262d3882bd0dc17f21b499adbd56",
+      "url": "https://www.eventbrite.it/e/canto-di-natale-da-charles-dickens-2026-tickets-2005755962076?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005764142544",
+      "title": "Scuola di Magia - Laboratorio di Bacchette Magiche",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Sat, Dec 19, 2:00 PM + altri 5",
+        "city": "Terni",
+        "region": "Umbria",
+        "province": "Terni"
+      },
+      "category": "Family And Education",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199046328%2F799590877543%2F1%2Foriginal.20261202-084746?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C355%2C1122%2C561&s=9034ff1b9e60732745cf05219f58a629",
+      "url": "https://www.eventbrite.it/e/scuola-di-magia-laboratorio-di-bacchette-magiche-tickets-2005762091409?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005819829104",
+      "title": "Scuola di Magia - Laboratorio Gagliardetti delle Case",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Sat, Dec 19, 2:00 PM + altri 5",
+        "city": "Terni",
+        "region": "Umbria",
+        "province": "Terni"
+      },
+      "category": "Family And Education",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199089961%2F799590877543%2F1%2Foriginal.20261202-205940?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=15fa6e57b8723cbe31d89750af4afe13",
+      "url": "https://www.eventbrite.it/e/scuola-di-magia-laboratorio-gagliardetti-delle-case-tickets-2005818965521?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2001914059843",
+      "title": "Crack the codes of Perugia with our thrilling outdoor escape game!",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 07:00 + altri 5",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F957004613%2F2256710623213%2F1%2Foriginal.20250210-150747?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443813092781&fp-y=0.592317205379&s=ce3aca01cc3d12a97f6b6f2c27cd3b54",
+      "url": "https://www.eventbrite.sg/e/crack-the-codes-of-perugia-with-our-thrilling-outdoor-escape-game-tickets-1244948978909?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006033990667",
+      "title": "La tombola di Einstein",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 15:30 + altri 1",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199297628%2F40762922962%2F1%2Foriginal.20261206-211858?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d3e3ca39612f664eeee205c13a290216",
+      "url": "https://www.eventbrite.it/e/la-tombola-di-einstein-tickets-2006033939514?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004163411715",
+      "title": "Masterclass Dario Fabbri",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Mon, Feb 8, 7:00 PM + altri 2",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197357182%2F2995009001718%2F1%2Foriginal.20261105-163459?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.107&fp-y=0.329&s=8e11367e90e353541543f057152f35b4",
+      "url": "https://www.eventbrite.com/e/biglietti-masterclass-dario-fabbri-2004163387643?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2001513890927",
       "title": "Discover Perugiaâs treasures with a scavenger hunt by World City Trail!",
       "description": "",
@@ -54,24 +216,6 @@
       "category": "Viaggi & Outdoor",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F956999013%2F2256710623213%2F1%2Foriginal.20250210-150138?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464646426114&fp-y=0.640644342926&s=62d7287f94cb2445d2942f029650b8c4",
       "url": "https://www.eventbrite.sg/e/discover-perugias-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-1244934636009?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "Eventbrite-2001914281506",
-      "title": "Crack the codes of Perugia with our thrilling outdoor escape game!",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "oggi alle 13:00 + altri 183",
-        "city": "Perugia",
-        "region": "Umbria",
-        "province": "Perugia"
-      },
-      "category": "Viaggi & Outdoor",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F957004613%2F2256710623213%2F1%2Foriginal.20250210-150747?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443813092781&fp-y=0.592317205379&s=ce3aca01cc3d12a97f6b6f2c27cd3b54",
-      "url": "https://www.eventbrite.sg/e/crack-the-codes-of-perugia-with-our-thrilling-outdoor-escape-game-tickets-1244948978909?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -147,6 +291,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2005123613705",
+      "title": "STATI GENERALI DELL'AMBIENTE | UMBRIA",
+      "description": "",
+      "startDate": "2026-01-27T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro del Pavone",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198378382%2F2987812414791%2F1%2Foriginal.20261120-082531?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5f1c2afce111467c825bdf239d419f5b",
+      "url": "https://www.eventbrite.it/e/stati-generali-dellambiente-umbria-tickets-2005123613705?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-1994931639235",
       "title": "PWR New Year's Mayhem",
       "description": "",
@@ -162,6 +324,42 @@
       "category": "Sports And Fitness",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198225091%2F294662522561%2F1%2Foriginal.20261118-082931?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7f1c3e4b61f4b3b8b92f9963ed38f72f",
       "url": "https://www.eventbrite.it/e/pwr-new-years-mayhem-tickets-1994931639235?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1998744001112",
+      "title": "Roma al BBQ - I piatti della tradizione Romana",
+      "description": "",
+      "startDate": "2026-02-06T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Roma Â· Sweet'n Smoke BBQ Academy",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F642436869%2F71121766625%2F1%2Foriginal.20231115-174257?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C30%2C960%2C480&s=cc25b70b62da0faff43c9e6e788b1016",
+      "url": "https://www.eventbrite.it/e/biglietti-roma-al-bbq-i-piatti-della-tradizione-romana-1998744001112?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004389271267",
+      "title": "I TESORI DELLA MENTE",
+      "description": "",
+      "startDate": "2026-03-06T08:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "BV Grand Hotel Assisi",
+        "city": "Assisi",
+        "region": "Umbria",
+        "province": "Assisi"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197498022%2F2501967773201%2F1%2Foriginal.20261107-172606?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.052&fp-y=0.494&s=a8c3416c8f2325d7fbee6ccfb04768aa",
+      "url": "https://www.eventbrite.it/e/biglietti-i-tesori-della-mente-2004389271267?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -2397,7 +2595,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "RSS-2939326671585878627",
+      "id": "RSS-6345796533063053843",
       "title": "| 5,6 DICEMBRE 2026 | VETRALLA – Sagra del Tozzetto",
       "description": "Appuntamento con il gusto assolutamente da non perdere in questa quinta edizione della Sagra del Tozzetto vetrallese! L&#8217;evento, che si svolgerà in Piazza della Rocca, è in collaborazione con la Scuola Alberghiera Farnese di Caprarola. Show cooking Contest miglior tozzetto Guinnes tozzetto più lungo del mondo Parata di Natale Una due giorni tutta da vivere tra gusto e non solo! Gli organizzatori vi aspettano a braccia aperte! CONTATTO: 351 989 14 56 L'articolo | 5,6 DICEMBRE 2026 | VETRALLA",
       "startDate": "2026-11-26T16:34:59+00:00",
@@ -2685,7 +2883,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "RSS-3090746257451109389",
+      "id": "RSS-2322063565361272331",
       "title": "| 5,6,7,8 DICEMBRE 2026 | CANINO – Sagra dell’Olivo",
       "description": "Dal 5 all’8 dicembre 2026 la cittadina di Canino celebra il suo prodotto simbolo con quattro giorni di festa, degustazioni, musica, spettacoli, intrattenimento e un programma tutto da vivere. E quest’anno le sorprese non finiscono qui…Ci sono sapori che raccontano una terra, profumi che custodiscono la memoria di intere generazioni e tradizioni che, anno dopo anno, continuano a unire una comunità. A Canino tutto questo ha un nome: Sagra dell’Olivo. Dal 5 all’8 dicembre 2026 torna uno degli appun",
       "startDate": "2026-11-27T23:51:00+00:00",
@@ -2703,7 +2901,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-2140026002710105962",
+      "id": "RSS-5767393752632156426",
       "title": "| Dal 4 al 13 DICEMBRE 2026 | CAPRANICA – Sagra della Polenta",
       "description": "Appuntamento con il gusto pre-natalizio assolutamente da non perdere! A Capranica VT torna la terza Sagra della Polenta! Gli Amici di San Rocco vi aspettano dal 4 al 13 dicembre 2026 per condividere anche quest&#8217;anno una buona polenta, brindisi e momenti di festa tutti da vivere! Nuova location: Piazzale della Madonna del Piano. Ecco gli appuntamenti: CENA : 4, 5, 6, 7, 11 e 12 dicembre PRANZO: 6, 8 e 13 dicembre Le prenotazioni sono aperte! Hai già deciso con chi venire? Raduna gli amici, ",
       "startDate": "2026-11-27T23:56:00+00:00",
@@ -2739,7 +2937,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-7393483912791996627",
+      "id": "RSS-2223091316914215052",
       "title": "| Dal 21 NOVEMBRE 2026 al 6 GENNAIO 2027 | VITERBO – Nel quartiere medievale di S. Pallegrino è tempo di Viterbo Christmas Village!",
       "description": "Preparati a vivere la notte più incantata dell’anno nella cornice da favola del quartiere medievale di Viterbo , dove la magia delle feste ospita l’evento del Natale 2026 in una cornice storico-architettonica straordinaria, tra palazzi storici, vicoli suggestivi e piazzette caratteristiche, regalando un’atmosfera d’altri tempi che rende l’evento unico e inimitabile rispetto a qualsiasi altro villaggio natalizio. È proprio nel quartiere San Pellegrino dal 21 novembre 2026 al 6 gennaio 2027 , inse",
       "startDate": "2026-11-28T08:34:38+00:00",
@@ -2955,7 +3153,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-7290922363195984762",
+      "id": "RSS-4788134037881964041",
       "title": "| Fino al 13 DICEMBRE 2026 | TUSCANIA – Twain Centro Produzione Danza: prosegue la nuova stagione tra danza, teatro e musica!",
       "description": "Dal 26 settembre al Supercinema di Tuscania prende il via la stagione di danza, teatro e musica di Twain Centro Produzione Danza , con la direzione artistica di Loredana Parrella . Anche per questa edizione torna il Focus Giovani , l&#8217;appuntamento dedicato alla nuova autorialità che vede quest&#8217;anno come protagonisti Specific Dancers, Michael Incarbone e Max Gomard, Priscilla Pizziol e Edoardo Sgambato , che inaugura la stagione il 26 settembre. La stagione continua all&#8217;insegna d",
       "startDate": "2026-11-29T23:28:00+00:00",
@@ -2973,7 +3171,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-3646818132380747983",
+      "id": "RSS-7007148049248854736",
       "title": "| 8 DICEMBRE 2026 | ORIOLO ROMANO – XXIV Festa dell’inverno",
       "description": "L&#8217;8 Dicembre 2026 torna a Oriolo Romano uno degli appuntamenti più attesi dell&#8217;anno, immersi nella magia della nostra Faggeta UNESCO: XXIV FESTA DELL&#8217;INVERNO E DELLA FAGGETA UNESCO DI MONTE RASCHIO Come ogni anno si propone l’escursione breve aperta a tutti: * Ritrovo: ore 14.30 in Piazza Giorgio Santacroce * Partenza: ore 15.00 * Percorso: 8 km * Alle 17.15 partirà la suggestiva fiaccolata da Monte Raschio. Ricordiamo che sono obbligatorie le scarpe da trekking. Al ritorno in ",
       "startDate": "2026-11-29T23:59:00+00:00",
@@ -2991,7 +3189,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-4961881408549717300",
+      "id": "RSS-2359533599521843540",
       "title": "| 6 DICEMBRE 2026 | MANZIANA – Torna Polentando! Spazio anche ad antiquariato ed artigianato",
       "description": "Un piatto di polenta fumante, le bancarelle da curiosare e il piacere di ritrovarsi in piazza quando l’inverno comincia a farsi sentire. Domenica 6 dicembre 2026, a partire dalle ore 12 , torna Polentando, l’appuntamento organizzato dalla Pro Loco di Manziana in piazza Tommaso Tittoni. La manifestazione nasce dal desiderio di condividere uno dei piatti più semplici e conviviali della tradizione contadina. La polenta calda diventa così il centro di un pranzo all’aperto capace di riunire residenti",
       "startDate": "2026-11-30T10:08:06+00:00",
@@ -3009,7 +3207,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-5755280096158673370",
+      "id": "RSS-5867423904351440355",
       "title": "| 6,8 DICEMBRE 2026 | BASSANO IN TEVERINA – “Incanto di Natale” e “Aspettando il Natale”: due giornate magiche tra mercatini, tombolata e non solo…",
       "description": "Il 6 e l’8 dicembre 2026 , Bassano in Teverina si trasforma per regalarvi due giornate magiche in attesa del Natale . Domenica lasciatevi alle spalle la frenesia quotidiana e immergetevi nell’atmosfera autentica del borgo in festa. Passeggiando senza fretta tra vicoli illuminati e vetrine addobbate, respirerete l’aria frizzante dell’inverno mentre curiosate tra bancarelle ricche di artigianato creativo, antiquariato e pezzi da collezione: l’occasione perfetta per scovare un regalo originale, fat",
       "startDate": "2026-11-30T10:50:22+00:00",
@@ -3027,7 +3225,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-686061818551754390",
+      "id": "RSS-7739127400686036827",
       "title": "| 27,28,29 NOVEMBRE e 4,5,6 DICEMBRE 2026 | CIVITELLA D’AGLIANO – Seconda edizione della Polentazza!",
       "description": "Da sabato 21 novembre 2026 fino a martedì 5 gennaio 2027, prendono il via a Civitella d’Agliano &nbsp;le iniziative per le festività natalizie . Primo appuntamento la Castagnata a cui seguirà, nei due lunghi fine settimana dal 27 al 29 novembre e dal 4 al 6 dicembre 2026 , la seconda edizione della&nbsp; Polentazza , l’evento enogastronomico che trasforma il cuore del paese in un punto d’incontro accogliente per salutare l’arrivo dell’inverno. Protagonista assoluta sarà la polenta fumante , serv",
       "startDate": "2026-11-30T12:08:06+00:00",
@@ -3045,7 +3243,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-7466112434276129680",
+      "id": "RSS-5362974450681466300",
       "title": "| 5 DICEMBRE 2026 | VITERBO – Al Teatro San Leonardo in scena la commedia “Lei, lui e il morto”: un defunto, due vivi e tutto quello che non si sono detti",
       "description": "Una commedia brillante, irriverente e dal ritmo serrato, in cui un cadavere in salotto diventa l’insolito protagonista di una coppia alle prese con incomprensioni, vecchi rancori, desideri e occasioni mancate. È “Lei, lui e il morto” , la commedia scritta da Michelangelo Gregori , in scena sabato 5 dicembre 2026 alle ore 19. Tutto comincia con il rientro a casa di una coppia dopo un funerale. Lui e lei non hanno nome: una scelta precisa dell’autore, che vuole trasformarli in una coppia universal",
       "startDate": "2026-11-30T23:20:00+00:00",
@@ -3063,7 +3261,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-5694382891607316395",
+      "id": "RSS-5941555299044522954",
       "title": "| 5,6,7,8 DICEMBRE 2026 | CANINO – Sagra dell’Olivo",
       "description": "Dal 5 all’8 dicembre 2026 la cittadina di Canino celebra il suo prodotto simbolo con quattro giorni di festa, degustazioni, musica, spettacoli, intrattenimento e un programma tutto da vivere. E quest’anno le sorprese non finiscono qui…Ci sono sapori che raccontano una terra, profumi che custodiscono la memoria di intere generazioni e tradizioni che, anno dopo anno, continuano a unire una comunità. A Canino tutto questo ha un nome: Sagra dell’Olivo. Dal 5 all’8 dicembre 2026 torna uno degli appun",
       "startDate": "2026-11-30T23:59:00+00:00",
@@ -3117,7 +3315,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-5109715732574156563",
+      "id": "RSS-2576660814021027793",
       "title": "| 7,19,30 DICEMBRE 2026 e 9 GENNAIO 2027 | TARQUINIA – Quattro passeggiate guidate con degustazioni a cura della guida turistica Claudia Moroni",
       "description": "Arte, storia, tradizioni e gusto accompagnano le festività con “Passeggiate tra storie e sapori – Itinerari natalizi a Tarquinia” . La rassegna, a cura della guida turistica Claudia Moroni , propone dal 7 dicembre 2026 al 9 gennaio 2027 quattro passeggiate guidate con degustazioni. Ogni appuntamento è un’occasione per vivere la città attraverso i suoi luoghi e le loro vicende. Lungo il percorso non mancheranno racconti, incontri teatrali e piccole sorprese. IL PROGRAMMA Il primo appuntamento, lu",
       "startDate": "2026-12-01T23:03:00+00:00",
@@ -3135,7 +3333,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-2386407201091650092",
+      "id": "RSS-794012086710094602",
       "title": "| Dal 4 al 13 DICEMBRE 2026 | CAPRANICA – Sagra della Polenta",
       "description": "Appuntamento con il gusto pre-natalizio assolutamente da non perdere! A Capranica VT torna la terza Sagra della Polenta! Gli Amici di San Rocco vi aspettano dal 4 al 13 dicembre 2026 per condividere anche quest&#8217;anno una buona polenta, brindisi e momenti di festa tutti da vivere! Nuova location: Piazzale della Madonna del Piano. Ecco gli appuntamenti: CENA : 4, 5, 6, 7, 11 e 12 dicembre PRANZO: 6, 8 e 13 dicembre Le prenotazioni sono aperte! Hai già deciso con chi venire? Raduna gli amici, ",
       "startDate": "2026-12-01T23:12:00+00:00",
@@ -3153,7 +3351,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-3496780015266040996",
+      "id": "RSS-8135998826836761553",
       "title": "| 8,12,13,19,20 DICEMBRE 2026 – 6 GENNAIO 2027 | SORIANO NEL CIMINO – Nuova edizione per “Natale al Castello”: eventi, mercatini e attività per grandi e piccoli!",
       "description": "Il Natale torna ad accendere il Castello Orsini di Soriano nel Cimino. Martedì 8 dicembre prende il via la seconda edizione di Natale al Castello, il progetto promosso dalla Pro Loco di Soriano nel Cimino in collaborazione con l&#8217;Amministrazione Comunale e con il coinvolgimento delle associazioni e delle realtà del territorio. Dopo il riscontro della prima edizione, l&#8217;iniziativa torna con un calendario ancora più ricco, pensato per trasformare uno dei luoghi più rappresentativi del bo",
       "startDate": "2026-12-01T23:40:00+00:00",
@@ -3171,7 +3369,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-1247334412039019521",
+      "id": "RSS-5095334392777452312",
       "title": "| 5 DICEMBRE 2026 | RONCIGLIONE – “Francesco – Il Musical 2026”: al Teatro Petrolini una storia di pace, fraternità e speranza",
       "description": "Prosegue la Stagione Teatrale 2026 del Teatro Comunale “Ettore Petrolini” di Ronciglione, con un nuovo appuntamento che unisce musica, teatro e spiritualità, portando sul palcoscenico una delle figure più significative della storia e della tradizione italiana. Sabato 5 dicembre alle ore 21.00 andrà in scena “Francesco – Il Musical 2026” , spettacolo della Compagnia Teatrale Sammartinese “Danilo Morucci” , con la regia di Mario Cutigni . Un musical dedicato alla figura di San Francesco d’Assisi, ",
       "startDate": "2026-12-01T23:53:00+00:00",
@@ -3261,7 +3459,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "RSS-1991385556447143937",
+      "id": "RSS-5811505119602915763",
       "title": "| Dal 6 DICEMBRE 2026 | CAPRAROLA – Al via la Stagione del Teatro Stefani! Ad inaugurare la rassegna Michele La Ginestra con “Mi hanno rimasto solo… 20 anni dopo”",
       "description": "Al via domenica 6 dicembre la stagione 2026-2027 del Teatro comunale Don Paolo Stefani di Caprarola, nell’ambito del progetto Francigena Festival. Il programma nasce dalla collaborazione tra il Comune di Caprarola e il Teatro Bianconi di Carbognano, diretto da Giuseppe Magagnini. L&#8217;imminente apertura del sipario segna un momento centrale all&#8217;interno del Progetto Francigena Festival , prestigiosa iniziativa di rete realizzata con il contributo della Regione Lazio . Un progetto strateg",
       "startDate": "2026-12-02T23:58:00+00:00",
@@ -3315,7 +3513,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-8679979086952916405",
+      "id": "RSS-6715850765704827041",
       "title": "| 6 DICEMBRE 2026 | CAPRAROLA – Michele La Ginestra inaugura la stagione del Teatro Stefani con “Mi hanno rimasto solo… 20 anni dopo”",
       "description": "Si alza il sipario sulla nuova stagione teatrale 2026/2027 del Teatro Comunale Don Paolo Stefani di Caprarola. Domenica 6 dicembre 2026, alle ore 17:30 , sarà Michele La Ginestra a inaugurare il cartellone con il suo celebre spettacolo “Mi hanno rimasto solo… 20 anni dopo” , scritto e diretto dallo stesso attore romano e arricchito dalla partecipazione straordinaria di Luca La Ginestra alla chitarra. L&#8217;evento segna l’avvio di una rassegna composta da quattro appuntamenti dedicati alla comm",
       "startDate": "2026-12-03T02:25:00+00:00",
@@ -3333,7 +3531,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-3301062153883819889",
+      "id": "RSS-4954452440788585546",
       "title": "| 6 DICEMBRE 2026 | BOLSENA – BolsenArte: da Bach a Bacharach ed il concerto lo compone il pubblico!",
       "description": "Un menu musicale da comporre al momento, portata dopo portata. Domenica 6 dicembre alle 18 il Piccolo Teatro Cavour di Bolsena ospita il Duo Youkali in “Musica alla carta – Da Bach a Bacharach”, nuovo appuntamento del Festival BolsenArte 2026/2027. Il concerto, originale e sorprendente, affida al pubblico un ruolo da protagonista: gli spettatori costruiranno insieme agli artisti il proprio percorso d’ascolto, scegliendo tra i 37 brani a disposizione. Come in un raffinato menu, dall’antipasto al ",
       "startDate": "2026-12-03T10:09:02+00:00",
@@ -3459,7 +3657,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-4933951261411291502",
+      "id": "RSS-5381526600177664434",
       "title": "| 5,6,7,8 DICEMBRE 2026 | CANINO – Sagra dell’Olivo",
       "description": "Dal 5 all’8 dicembre 2026 la cittadina di Canino celebra il suo prodotto simbolo con quattro giorni di festa, degustazioni, musica, spettacoli, intrattenimento e un programma tutto da vivere. E quest’anno le sorprese non finiscono qui…Ci sono sapori che raccontano una terra, profumi che custodiscono la memoria di intere generazioni e tradizioni che, anno dopo anno, continuano a unire una comunità. A Canino tutto questo ha un nome: Sagra dell’Olivo. Dal 5 all’8 dicembre 2026 torna uno degli appun",
       "startDate": "2026-12-03T23:10:00+00:00",
@@ -3531,7 +3729,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-5517325179616715820",
+      "id": "RSS-7595220330824316515",
       "title": "| 8,23 DICEMBRE 2026 | TARQUINIA – La magica Parata di Natale illumina il centro storico: musica, colori e allegria",
       "description": "Tarquinia si prepara ad accogliere le feste con La magica Parata di Natale, un corteo che porterà nelle strade del centro storico musica, colori e allegria. L&#8217;iniziativa, organizzata dal gruppo &#8220;Troppo Forti&#8221; con il patrocinio del Comune di Tarquinia e della Pro Loco Tarquinia, si terrà in due appuntamenti l&#8217;8 e il 23 dicembre 2026, alle 16.30 . Il primo appuntamento, l&#8217;8 dicembre, segnerà l&#8217;inizio ufficiale delle festività: in piazza Cavour si terrà infatti l",
       "startDate": "2026-12-04T23:39:00+00:00",
@@ -3729,7 +3927,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "RSS-7095873084907856367",
+      "id": "RSS-3872281860970766893",
       "title": "| Dall’8 DICEMBRE 2026 al 6 GENNAIO 2027 | ONANO – Un Natale tutto da vivere: il programma!",
       "description": "Si avvicinano le Festività Natalizie d Onano si prepara con un programma ricco di iniziative tutte da vivere! Si partirà l&#8217;8 dicembre con l&#8217;inaugurazione e l&#8217;apertura della Casa di Babbo Natale e del Presepio fino ad arrivare al 6 gennaio 2027 con l&#8217;appuntamento finale: estrazione della lotteria delle feste con ricchi premi. Scopri di seguito il programma per non perderti neanche un&#8217;appuntamento! Onano ti aspetta! L'articolo | Dall&#8217;8 DICEMBRE 2026 al 6 GENNAIO",
       "startDate": "2026-12-05T23:11:00+00:00",
@@ -3747,7 +3945,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-6109936438812057951",
+      "id": "RSS-3628690503102656966",
       "title": "| Dal 4 al 13 DICEMBRE 2026 | CAPRANICA – Sagra della Polenta",
       "description": "Appuntamento con il gusto pre-natalizio assolutamente da non perdere! A Capranica VT torna la terza Sagra della Polenta! Gli Amici di San Rocco vi aspettano dal 4 al 13 dicembre 2026 per condividere anche quest&#8217;anno una buona polenta, brindisi e momenti di festa tutti da vivere! Nuova location: Piazzale della Madonna del Piano. Ecco gli appuntamenti: CENA : 4, 5, 6, 7, 11 e 12 dicembre PRANZO: 6, 8 e 13 dicembre Le prenotazioni sono aperte! Hai già deciso con chi venire? Raduna gli amici, ",
       "startDate": "2026-12-05T23:14:00+00:00",
@@ -3765,7 +3963,7 @@
       "source": "Eventi della Tuscia"
     },
     {
-      "id": "RSS-6995285226110756149",
+      "id": "RSS-1720550620070185249",
       "title": "| 20 DICEMBRE 2026 | CASTEL SANT’ELIA – “Sol Invictus”: tutto pronto per il reading Misteri d’Inverno",
       "description": "È la luce, con il suo fascino antico e simbolico, a fare da protagonista alla IX edizione di “Sol Invictus” , la manifestazione che il 19 e il 20 dicembre 2026 tornerà ad animare Castel Sant’Elia, nel Viterbese, con un programma dedicato alla cultura, alla storia e alle suggestioni del solstizio d’inverno. Un appuntamento che quest’anno assume un significato ancora più speciale, coincidendo con i 900 anni dalla dedicazione della Basilica di Sant’Elia, luogo in cui si rinnova una tradizione capac",
       "startDate": "2026-12-05T23:38:00+00:00",
@@ -3855,7 +4053,7 @@
       "source": "Zero"
     },
     {
-      "id": "RSS-2085023949636478775",
+      "id": "RSS-8033682952543828611",
       "title": "| 8,12,13,19,20 DICEMBRE 2026 – 6 GENNAIO 2027 | SORIANO NEL CIMINO – Nuova edizione per “Natale al Castello”: eventi, mercatini e attività per grandi e piccoli!",
       "description": "Il Natale torna ad accendere il Castello Orsini di Soriano nel Cimino. Martedì 8 dicembre prende il via la seconda edizione di Natale al Castello, il progetto promosso dalla Pro Loco di Soriano nel Cimino in collaborazione con l&#8217;Amministrazione Comunale e con il coinvolgimento delle associazioni e delle realtà del territorio. Dopo il riscontro della prima edizione, l&#8217;iniziativa torna con un calendario ancora più ricco, pensato per trasformare uno dei luoghi più rappresentativi del bo",
       "startDate": "2026-12-07T13:30:46+00:00",
@@ -3909,6 +4107,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "RSS-1810112026562661685",
+      "title": "| Dal 21 NOVEMBRE 2026 al 6 GENNAIO 2027 | VITERBO – Nel quartiere medievale di S. Pallegrino è tempo di Viterbo Christmas Village!",
+      "description": "Preparati a vivere la notte più incantata dell’anno nella cornice da favola del quartiere medievale di Viterbo , dove la magia delle feste ospita l’evento del Natale 2026 in una cornice storico-architettonica straordinaria, tra palazzi storici, vicoli suggestivi e piazzette caratteristiche, regalando un’atmosfera d’altri tempi che rende l’evento unico e inimitabile rispetto a qualsiasi altro villaggio natalizio. È proprio nel quartiere San Pellegrino dal 21 novembre 2026 al 6 gennaio 2027 , inse",
+      "startDate": "2026-12-07T19:57:56+00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Viterbo",
+        "city": "Viterbo",
+        "region": "Lazio",
+        "province": "Viterbo"
+      },
+      "category": "Eventi & Cultura",
+      "image": "https://www.visitlazio.com/app/uploads/2026/09/748418734_1433455582165074_2822062988291901274_n.jpg",
+      "url": "https://www.eventidellatuscia.it/dal-21-novembre-2026-al-6-gennaio-2027-viterbo-nel-quartiere-medievale-di-s-pallegrino-e-tempo-di-viterbo-christmas-village-2-2-2/",
+      "source": "Eventi della Tuscia"
+    },
+    {
       "id": "Zero-116159624219926475",
       "title": "Paolo Angeli &#038; Tenore Murales de Orgosolo",
       "description": "“Vinti ‘e Maju”unisce la tradizione musicale sarda alla sperimentazione contemporanea, mettendo in dialogo la chitarra sarda preparata di Paolo Angeli e il canto gutturale del Tenore Murales di Orgosolo.",
@@ -3945,6 +4161,96 @@
       "source": "Zero"
     },
     {
+      "id": "Eventbrite-2005295394506",
+      "title": "OPEN DAY 12 Dicembre 2026 - UniversitÃ dei Sapori",
+      "description": "",
+      "startDate": "2026-12-08T09:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1174209380%2F143256784706%2F1%2Foriginal.20260107-152423?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C45%2C1280%2C640&s=a3be61afd0902d31802f9fe7d1135b59",
+      "url": "https://www.eventbrite.it/e/biglietti-open-day-12-dicembre-2026-universita-dei-sapori-2005295394506?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003122461204",
+      "title": "SMAU Umbria 2026",
+      "description": "",
+      "startDate": "2026-12-08T09:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195782192%2F155166130626%2F1%2Foriginal.20261014-142713?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f952c25bc22a41cf1df380f2e8c68617",
+      "url": "https://www.eventbrite.it/e/biglietti-smau-umbria-2026-2003122461204?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003959274134",
+      "title": "I Liberali - L'Estremo Centro",
+      "description": "",
+      "startDate": "2026-12-08T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Nazionale Spazio Eventi",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Istituzioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197261753%2F308074433321%2F1%2Foriginal.20261104-145321?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7d0c767018e7870cba932348d256757f",
+      "url": "https://www.eventbrite.it/e/biglietti-i-liberali-lestremo-centro-2003959274134?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2000261504004",
+      "title": "Flos Olei Tour in Rome - Extravergine Day at The Westin Excelsior",
+      "description": "",
+      "startDate": "2026-12-08T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1158533193%2F2505896583701%2F1%2Foriginal.20251021-134806?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8cacd2f7e293186b3aec81ca495584c4",
+      "url": "https://www.eventbrite.it/e/biglietti-flos-olei-tour-in-rome-extravergine-day-at-the-westin-excelsior-2000261504004?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005679736082",
+      "title": "Arte in dialogo",
+      "description": "",
+      "startDate": "2026-12-08T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199200656%2F3012521705487%2F1%2Foriginal.20261204-145114?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4513bfae156a3003d7979b6a316489b6",
+      "url": "https://www.eventbrite.com/e/biglietti-arte-in-dialogo-2005679736082?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2004473826173",
       "title": "NATALE AL CASTELLO",
       "description": "",
@@ -3963,6 +4269,150 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2006068903091",
+      "title": "Metropoli in Gioco - Nettuno",
+      "description": "",
+      "startDate": "2026-12-08T10:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Nettuno",
+        "region": "Lazio",
+        "province": "Nettuno"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199342153%2F506895623133%2F1%2Foriginal.20261207-162232?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f89fe8b15f31f5ca05433b868b71d45a",
+      "url": "https://www.eventbrite.it/e/metropoli-in-gioco-nettuno-tickets-2006068903091?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2002290135696",
+      "title": "IN ITINERE ROMA | Passeggiata filosofica Gratitudine",
+      "description": "",
+      "startDate": "2026-12-08T10:45:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Salute & Benessere",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194355909%2F188429894378%2F1%2Foriginal.20260925-124843?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=806c681d1ee89801bdd3067f199687ed",
+      "url": "https://www.eventbrite.it/e/in-itinere-roma-passeggiata-filosofica-gratitudine-tickets-2002290135696?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005396276246",
+      "title": "Artigianato 5.0: la cultura del progetto tra tradizione e innovazione",
+      "description": "",
+      "startDate": "2026-12-08T11:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Latina",
+        "region": "Lazio",
+        "province": "Latina"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198749652%2F250205091817%2F1%2Foriginal.20261126-162712?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.046&fp-y=0.522&s=0a14d8aed368e9e237cd45c3c54deb56",
+      "url": "https://www.eventbrite.it/e/artigianato-50-la-cultura-del-progetto-tra-tradizione-e-innovazione-tickets-2005396276246?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005431247847",
+      "title": "Inaugurazione Showroom Germani",
+      "description": "",
+      "startDate": "2026-12-08T12:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roccasecca Stazione",
+        "region": "Lazio",
+        "province": "Roccasecca Stazione"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199000703%2F3021405118114%2F1%2Foriginal.20261201-172110?w=320&auto=format%2Ccompress&q=75&sharp=10&rect=38%2C653%2C566%2C283&s=eb406096eda9f4565dad8619831883aa",
+      "url": "https://www.eventbrite.com/e/biglietti-inaugurazione-showroom-germani-2005431247847?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005387240219",
+      "title": "Tra memoria e innovazione: Beni culturali e tecnologie 5.0",
+      "description": "",
+      "startDate": "2026-12-08T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Viterbo",
+        "region": "Lazio",
+        "province": "Viterbo"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198749596%2F250205091817%2F1%2Foriginal.20261126-162603?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.044&fp-y=0.51&s=ca8c6a44a17f258615b3e81f65f32689",
+      "url": "https://www.eventbrite.it/e/tra-memoria-e-innovazione-beni-culturali-e-tecnologie-50-tickets-2005387240219?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005387218153",
+      "title": "Fabbrica 5.0 e Automazione: verso sistemi produttivi intelligenti",
+      "description": "",
+      "startDate": "2026-12-08T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Ferentino",
+        "region": "Lazio",
+        "province": "Frosinone"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198749555%2F250205091817%2F1%2Foriginal.20261126-162457?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.044&fp-y=0.529&s=9c0e3f572697a76db57ada6d0c847444",
+      "url": "https://www.eventbrite.it/e/fabbrica-50-e-automazione-verso-sistemi-produttivi-intelligenti-tickets-2005387218153?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004713794926",
+      "title": "Che fine ha fatto Mamma Natale?",
+      "description": "",
+      "startDate": "2026-12-08T15:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Frascati",
+        "region": "Lazio",
+        "province": "Frascati"
+      },
+      "category": "Festivita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197938973%2F3014652138855%2F1%2Foriginal.20261113-190236?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494&fp-y=0.089&s=82186b19d1daf4d4395c11fc5c74cd4b",
+      "url": "https://www.eventbrite.com/e/che-fine-ha-fatto-mamma-natale-tickets-2004713794926?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005646683220",
+      "title": "Foot Locker x Asics ARCADE GAME",
+      "description": "",
+      "startDate": "2026-12-08T16:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199048975%2F1454566949313%2F1%2Foriginal.20261202-095358?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=56971c2d96f20c8caba95a58476180ba",
+      "url": "https://www.eventbrite.it/e/foot-locker-x-asics-arcade-game-tickets-2005646683220?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2004970618091",
       "title": "BWC - Bollicine Wine Fest 4Â° edizione",
       "description": "",
@@ -3970,7 +4420,7 @@
       "endDate": null,
       "location": {
         "name": "",
-        "address": "NovitÃ",
+        "address": "Le vendite finiranno presto",
         "city": "Roma",
         "region": "Lazio",
         "province": "Roma"
@@ -3997,6 +4447,204 @@
       "image": "https://zero-media.s3.amazonaws.com/uploads/2026/11/899248991_1601135751812932_3900790380800017159_n-e1795428759439.jpeg",
       "url": "https://zero.eu/it/eventi/385307-spartiti-monk,roma/",
       "source": "Zero"
+    },
+    {
+      "id": "Eventbrite-2003850610117",
+      "title": "FROZEN: LA MAGIA DI ELSA E ANNA",
+      "description": "",
+      "startDate": "2026-12-08T16:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Francesco Torti",
+        "city": "Bevagna",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196582023%2F1317917663583%2F1%2Foriginal.20261026-100124?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ff385753df30da56361699ac3a38f691",
+      "url": "https://www.eventbrite.it/e/biglietti-frozen-la-magia-di-elsa-e-anna-2003850610117?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005124683906",
+      "title": "Natale in tutte le lingue del mondo - Concerto di Natale (gratuito)",
+      "description": "",
+      "startDate": "2026-12-08T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "In esaurimento",
+        "city": "Terni",
+        "region": "Umbria",
+        "province": "Terni"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198378977%2F1244180209423%2F1%2Foriginal.20261120-084508?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3d72417f05f9e1e064a531e3ab1cc992",
+      "url": "https://www.eventbrite.it/e/natale-in-tutte-le-lingue-del-mondo-concerto-di-natale-gratuito-tickets-2005124683906?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005700325666",
+      "title": "Festival Culturale MÃ©xico Vivo",
+      "description": "",
+      "startDate": "2026-12-08T18:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "In esaurimento",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198992405%2F2975556650801%2F1%2Foriginal.20261201-153137?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C108%2C1920%2C960&s=5c212c8fc600b389003c8a773ca33140",
+      "url": "https://www.eventbrite.it/e/biglietti-festival-culturale-mexico-vivo-2005700325666?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005537935954",
+      "title": "Case vacanza o affitto lungo? Guida ai contratti 2027",
+      "description": "",
+      "startDate": "2026-12-08T18:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198786876%2F1878426592063%2F1%2Foriginal.20261127-143504?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.153&fp-y=0.498&s=76b7b07db8fa8bd2e102d23255d0aa68",
+      "url": "https://www.eventbrite.it/e/case-vacanza-o-affitto-lungo-guida-ai-contratti-2027-tickets-2005537935954?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005469210394",
+      "title": "SOL INVICTUS ROMA",
+      "description": "",
+      "startDate": "2026-12-08T19:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198997790%2F470876173671%2F1%2Foriginal.20261201-164457?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C64%2C1280%2C640&s=9b203230eccc1b507fce80a8db49e236",
+      "url": "https://www.eventbrite.it/e/sol-invictus-roma-tickets-2005469210394?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005392899145",
+      "title": "Coro INcanto - Concerto di Natale",
+      "description": "",
+      "startDate": "2026-12-08T19:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198605601%2F3022184202797%2F1%2Foriginal.20261124-131146?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d7b07c7f35d23809ef39844e56798206",
+      "url": "https://www.eventbrite.com/e/biglietti-coro-incanto-concerto-di-natale-2005392899145?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005278287338",
+      "title": "Bella Wakame live Nuovo Cinema Carpine â Sacred Noise26",
+      "description": "",
+      "startDate": "2026-12-08T19:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Nuovo Cinema Carpine",
+        "city": "Magione",
+        "region": "Umbria",
+        "province": "Magione"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198529727%2F2950820773291%2F1%2Foriginal.20261123-132430?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.542&fp-y=0.527&s=71e618671347f1667c47fb69c4d39131",
+      "url": "https://www.eventbrite.it/e/bella-wakame-live-nuovo-cinema-carpine-sacred-noise26-tickets-2005278287338?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005959248110",
+      "title": "UNCUT presenta: 12 Angry men (1957), di Sidney Lumet",
+      "description": "",
+      "startDate": "2026-12-08T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Fondi",
+        "region": "Lazio",
+        "province": "Fondi"
+      },
+      "category": "Cinema & Media",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199193250%2F2966473108001%2F1%2Foriginal.20261204-113625?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.322&fp-y=0.485&s=a31353dcea4973be8179c70d3fecdfa1",
+      "url": "https://www.eventbrite.com/e/biglietti-uncut-presenta-12-angry-men-1957-di-sidney-lumet-2005959248110?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006010973823",
+      "title": "Alvito LUDICA | evento 33 | 8/12/2026",
+      "description": "",
+      "startDate": "2026-12-08T20:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Alvito",
+        "region": "Lazio",
+        "province": "Alvito"
+      },
+      "category": "Hobby & Tempo libero",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180950328%2F2992427024515%2F1%2Foriginal.20260329-205315?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.517&fp-y=1.0&s=abf234b00b9daeb1b29e214c708307bf",
+      "url": "https://www.eventbrite.it/e/biglietti-alvito-ludica-evento-33-8122026-2006010973823?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004482959491",
+      "title": "Martingala â Il mondo ludico | Release Party",
+      "description": "",
+      "startDate": "2026-12-08T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197430194%2F3020513916065%2F1%2Foriginal.20261106-144118?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=59ed9da7a286543c62d9ab82c0c674ea",
+      "url": "https://www.eventbrite.it/e/biglietti-martingala-il-mondo-ludico-release-party-2004482959491?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005478971590",
+      "title": "COME LA VITA",
+      "description": "",
+      "startDate": "2026-12-08T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198695796%2F2963645824591%2F1%2Foriginal.20261125-175307?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.56&fp-y=0.058&s=2d743111c0a1662116362f44716a32f0",
+      "url": "https://www.eventbrite.it/e/come-la-vita-tickets-2005478971590?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
     },
     {
       "id": "Zero-5933758102578913146",
@@ -4215,7 +4863,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-4722776298654940889",
+      "id": "Zero-3692699530581923018",
       "title": "Filippo Quezel &#8211; &#8220;Tirannosauro&#8221;",
       "description": "Un'indagine sulla famiglia, i suoi ruoli e le sue tossicità. Protagoniste due persone distanti che possono solo scriversi lettere: alcune sono state conservate, altre perdute.",
       "startDate": "2026-12-11T00:00:00+00:00",
@@ -4305,7 +4953,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-1532838813430495209",
+      "id": "Zero-5918016846564781328",
       "title": "Fuck Normality w/ Dame Area",
       "description": "Da Barcellona, un carico di suoni industrial neri come la pece. Prima e dopo dj set a cura di A-Tweed, Etta Simone & Nic Casalino, Kodacci.",
       "startDate": "2026-12-11T22:00:00+00:00",
@@ -4323,7 +4971,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-3861643470070325646",
+      "id": "Zero-8017519858063436103",
       "title": "Fontanesi 50",
       "description": "Una mostra personale raccoglie cinquanta opere uniche, mai riprodotte né esposte prima, firmate dal Michelangelo del mash-up fotografico. Opening sabato 12 dicembre dalle 18:30, nei giorni successivi la mostra sarà visitabile dalle 15:00 alle 19:00.",
       "startDate": "2026-12-12T00:00:00+00:00",
@@ -4341,7 +4989,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-8243656338133071241",
+      "id": "Zero-6312821782102664106",
       "title": "F.O.O.L._Falling Out of Love Live",
       "description": "In occasione della mostra che celebra il ventennale della carriera di Alessandro Sciarroni, il MACRO ospita un programma di live performance e workshop a cura di Lisa Gilardino e dello stesso Alessandro Sciarroni.",
       "startDate": "2026-12-12T00:00:00+00:00",
@@ -4395,7 +5043,43 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Zero-1642468607362996657",
+      "id": "Eventbrite-2005632837808",
+      "title": "La Sardegna di Vinodabere 2026 1Â° giornata 12 dicembre 2026",
+      "description": "",
+      "startDate": "2026-12-12T10:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198909442%2F3022608369323%2F1%2Foriginal.20261130-130932?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=53fbb17042306e79d5718794f060357e",
+      "url": "https://www.eventbrite.com/e/la-sardegna-di-vinodabere-2026-1-giornata-12-dicembre-2026-tickets-2005632837808?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004123960716",
+      "title": "Tasting Event Vinibuoni d'Italia 2027",
+      "description": "",
+      "startDate": "2026-12-12T17:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198807070%2F2468037864851%2F1%2Foriginal.20261127-222423?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.075&fp-y=0.434&s=4c0c0e5b285de231be2b975dd35d2135",
+      "url": "https://www.eventbrite.it/e/biglietti-tasting-event-vinibuoni-ditalia-2027-2004123960716?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Zero-8123573661707112565",
       "title": "STEN • LEX &#8211; &#8220;Multipli&#8221;",
       "description": "Mostra in studio con nuovi e vecchi lavori.",
       "startDate": "2026-12-12T17:30:00+00:00",
@@ -4413,7 +5097,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-2064942029752416393",
+      "id": "Zero-6684472802325627845",
       "title": "#ALTRNTV w/ C&#8217;mon Tigre",
       "description": "I suoni pan-mediterranei dei C'mon Tigre tornano in versione live per la presentazione del nuovo album \"Lumina\".",
       "startDate": "2026-12-12T21:00:00+00:00",
@@ -4449,7 +5133,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Zero-3578050355710735917",
+      "id": "Zero-2722668122942675250",
       "title": "Carlo Bernardini &#8211; &#8220;Il buio di cristallo&#8221;",
       "description": "In mostra il nuovo lavoro dell'artista, che con la sua fibra ottica luminosa ridisegnerà gli spazi della Fondazione. Opening domenica 13 dicembre dalle 12:00 alle 20:00.",
       "startDate": "2026-12-13T00:00:00+00:00",
@@ -4485,7 +5169,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Zero-1272068292935929445",
+      "id": "Zero-8915314637920575620",
       "title": "Lenta Mente",
       "description": "La domenica del Magma scorre elettronica con il live di Francesco Chirico e i dj set di SDR e della Lentamente crew.",
       "startDate": "2026-12-13T21:00:00+00:00",
@@ -4503,7 +5187,43 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-2913115803308663459",
+      "id": "Eventbrite-2002732672335",
+      "title": "Frascati Wine Tasting & Food Pairing Experience in the Old Town",
+      "description": "",
+      "startDate": "2026-12-14T00:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "oggi alle 18:00 + altri 89",
+        "city": "Frascati",
+        "region": "Lazio",
+        "province": "Frascati"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187626234%2F1150915343573%2F1%2Foriginal.20260625-094005?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.354&s=fa38a751d4c409d9693643db583d2c55",
+      "url": "https://www.eventbrite.com/e/frascati-wine-tasting-food-pairing-experience-in-the-old-town-tickets-1992556741853?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005498654462",
+      "title": "Fondazione Perugia, Concerto di Natale 2026, Coro Gospel",
+      "description": "",
+      "startDate": "2026-12-14T18:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Morlacchi",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198730561%2F712883223103%2F1%2Foriginal.20261126-092333?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.286&fp-y=0.226&s=a067ae1f07ae377d496a1a6b74f2b749",
+      "url": "https://www.eventbrite.it/e/fondazione-perugia-concerto-di-natale-2026-coro-gospel-tickets-2005498654462?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Zero-3919183090496629943",
       "title": "Herbie Hancock",
       "description": "Il ritorno di una leggenda assoluta del jazz e della musica mondiale per la sua unica data italiana del 2026.",
       "startDate": "2026-12-14T20:00:00+00:00",
@@ -4521,6 +5241,60 @@
       "source": "Zero"
     },
     {
+      "id": "Zero-8544288479436863844",
+      "title": "Sonic Yolk x Shhh/Peaceful",
+      "description": "I due progetti insieme all'Istituto Italiano di Cultura Polacca presentano i live hardcore rap sperimentale di TONFA e Krenz da Varsavia. In apertura talk con Valerio Mattioli e il giornalista polacco Filip Kalinowski, chiusura con il dj set di DJ Zeten.",
+      "startDate": "2026-12-15T19:30:00+00:00",
+      "endDate": "2026-12-15T00:00:00+00:00",
+      "location": {
+        "name": "30Formiche",
+        "address": "Via del Mandrione, 3, 00176, Roma",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://zero-media.s3.amazonaws.com/uploads/2026/11/475761073_1145042197002354_4610600261845887904_n.jpg",
+      "url": "https://zero.eu/it/eventi/386029-sonic-yolk-x-shhh-peaceful,roma/",
+      "source": "Zero"
+    },
+    {
+      "id": "Eventbrite-2005265095882",
+      "title": "Sicurezza oggi: oltre le procedure, dentro i comportamenti",
+      "description": "",
+      "startDate": "2026-12-16T15:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Perugia",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198521214%2F290277042596%2F1%2Foriginal.20261123-101446?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df7fd0d8996c77d349ea0f9076c491c8",
+      "url": "https://www.eventbrite.com/e/sicurezza-oggi-oltre-le-procedure-dentro-i-comportamenti-tickets-2005265095882?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005628858907",
+      "title": "CONCERTO \"ASPETTANDO IL NATALE\"",
+      "description": "",
+      "startDate": "2026-12-16T16:15:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Roma Â· Biblioteca Casanatense",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198904447%2F3018655600279%2F1%2Foriginal.20261130-110523?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.521&fp-y=0.561&s=c9c4666377bd235c22a011988e2de146",
+      "url": "https://www.eventbrite.it/e/concerto-aspettando-il-natale-tickets-2005628858907?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2003807434979",
       "title": "Vino e Cioccolato: una storia dâamore e di armoniaâ¦possibile!",
       "description": "",
@@ -4536,6 +5310,204 @@
       "category": "Sagre & Enogastronomia",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196424621%2F359805918495%2F1%2Foriginal.20261023-074814?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.646&fp-y=0.542&s=42cafa5462616853698ba9efe28b04f7",
       "url": "https://www.eventbrite.com/e/vino-e-cioccolato-una-storia-damore-e-di-armoniapossibile-tickets-2003807434979?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005397415654",
+      "title": "Materia futura: Bioeconomia 5.0 e l'impresa di domani",
+      "description": "",
+      "startDate": "2026-12-17T11:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Spazio Attivo Rieti Lazio Innova",
+        "city": "Rieti",
+        "region": "Lazio",
+        "province": "Rieti"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198749840%2F250205091817%2F1%2Foriginal.20261126-163125?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.042&fp-y=0.495&s=396ed15ec8186750a3452b46a57a67ef",
+      "url": "https://www.eventbrite.it/e/materia-futura-bioeconomia-50-e-limpresa-di-domani-tickets-2005397415654?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005263469016",
+      "title": "MIREGLA docufilm al cinema Aquila",
+      "description": "",
+      "startDate": "2026-12-18T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Nuovo Cinema Aquila",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Cinema & Media",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198549649%2F2759368100551%2F1%2Foriginal.20261123-181304?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.147&fp-y=0.425&s=0f8fa5a7cbf449f229883aab7d8f8cc9",
+      "url": "https://www.eventbrite.com/e/miregla-docufilm-al-cinema-aquila-tickets-2005263469016?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005713152030",
+      "title": "AperiMi - Xmas Special",
+      "description": "",
+      "startDate": "2026-12-18T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "The Sanctuary Eco Retreat",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Festivita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199335372%2F1363270003143%2F1%2Foriginal.20261207-144225?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.517&fp-y=0.121&s=e1e9923ac182cf7ebadb261e99653fa8",
+      "url": "https://www.eventbrite.com/e/aperimi-xmas-special-tickets-2005713152030?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005702759947",
+      "title": "Aria Fresca",
+      "description": "",
+      "startDate": "2026-12-18T20:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Secret Location",
+        "city": "Rome",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1182656772%2F163010522667%2F1%2Foriginal.20260421-103950?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bc468eaa6255964cb2405e018eb0735a",
+      "url": "https://www.eventbrite.it/e/aria-fresca-tickets-2005702759947?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005266584334",
+      "title": "Frances Alina e la Rinky Tinky Jazz Orchestra",
+      "description": "",
+      "startDate": "2026-12-18T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Eduardo De Filippo",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198523639%2F544757584523%2F1%2Foriginal.20261123-110002?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c5af65b2a7f492344df9cd2227d434d3",
+      "url": "https://www.eventbrite.it/e/frances-alina-e-la-rinky-tinky-jazz-orchestra-tickets-2005266584334?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004897944723",
+      "title": "\"ALBERI\"",
+      "description": "",
+      "startDate": "2026-12-18T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Subasio",
+        "city": "Spello",
+        "region": "Umbria",
+        "province": "Spello"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199244406%2F1120615388263%2F1%2Foriginal.20261205-101615?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.561&fp-y=0.368&s=e07215b3536681c6ec4f5e2f97d82663",
+      "url": "https://www.eventbrite.com/e/alberi-tickets-2004897944723?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004943465878",
+      "title": "KLC Christmas School Show 2026",
+      "description": "",
+      "startDate": "2026-12-19T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Sat, Dec 19, 3:00 PM",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Festivita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198238820%2F2981936247551%2F1%2Foriginal.20261118-132905?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7042696e3f4d2afbdda386421004c832",
+      "url": "https://www.eventbrite.it/e/klc-christmas-school-show-2026-tickets-2004943465878?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2002999939739",
+      "title": "A Ceremony of Carols di Benjamin Britten - ore 17:30",
+      "description": "",
+      "startDate": "2026-12-19T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Abbazia di San Pietro",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197973984%2F583988149543%2F1%2Foriginal.20261114-120330?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.115&fp-y=0.507&s=e29e69d5c2b0c4d702d16d9270d01db9",
+      "url": "https://www.eventbrite.it/e/a-ceremony-of-carols-di-benjamin-britten-ore-1730-tickets-2002999939739?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005555201596",
+      "title": "IL CANTO DI NATALE DI MARIA NARDONE",
+      "description": "",
+      "startDate": "2026-12-19T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Aula Pacis",
+        "city": "Cassino",
+        "region": "Lazio",
+        "province": "Cassino"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198808767%2F3005388221208%2F1%2Foriginal.20261127-231639?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.502&fp-y=0.344&s=11d2ad15ab53bd1599becbf18f8ef336",
+      "url": "https://www.eventbrite.com/e/il-canto-di-natale-di-maria-nardone-tickets-2005555201596?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005084800614",
+      "title": "Sanremo Reloaded â Il Festival, dal vivo. A modo nostro.",
+      "description": "",
+      "startDate": "2026-12-19T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "NovitÃ",
+        "city": "CittÃ di Castello",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198322465%2F2078930029753%2F1%2Foriginal.20261119-144840?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=725353de480dfca28ddc7645db73b0a0",
+      "url": "https://www.eventbrite.com/e/sanremo-reloaded-il-festival-dal-vivo-a-modo-nostro-tickets-2005084800614?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005371338657",
+      "title": "TREKKING E CALICI",
+      "description": "",
+      "startDate": "2026-12-20T09:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Genzano di Roma",
+        "city": "Genzano di Roma",
+        "region": "Lazio",
+        "province": "Genzano di Roma"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198593843%2F450993845838%2F1%2Foriginal.20261124-090023?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7be7f2e5f60dd50495d6e0b54b1bb8a1",
+      "url": "https://www.eventbrite.it/e/trekking-e-calici-tickets-2005371338657?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -4557,6 +5529,42 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2005506434733",
+      "title": "Persian Yalda in Rome",
+      "description": "",
+      "startDate": "2026-12-20T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Latta Fermenti e Miscele",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Festivita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198744348%2F2981826575181%2F1%2Foriginal.20261126-143641?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.822&fp-y=0.411&s=0a7fd21bde0409c82066436c0e74c0f3",
+      "url": "https://www.eventbrite.com/e/biglietti-persian-yalda-in-rome-2005506434733?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005815747897",
+      "title": "CENA DI NATALE - ROTARACT PERUGIA TRASIMENO",
+      "description": "",
+      "startDate": "2026-12-20T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Villa Buitoni- Antonello Orlandi",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Beneficenza",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199086328%2F3008854493447%2F1%2Foriginal.20261202-201353?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.502&fp-y=0.474&s=2fa7c38bf60fba2ae5c384de968c73d4",
+      "url": "https://www.eventbrite.com/e/cena-di-natale-rotaract-perugia-trasimeno-tickets-2005815747897?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2002909258509",
       "title": "NATALE IN MUSICAL N.D. - Hairspray & Thirteen",
       "description": "",
@@ -4572,6 +5580,78 @@
       "category": "Arte & Cultura",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195017554%2F453308604514%2F1%2Foriginal.20261004-180031?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.083&fp-y=0.509&s=61be54636c5d97a7934be3aad7ce5b83",
       "url": "https://www.eventbrite.it/e/biglietti-natale-in-musical-nd-hairspray-thirteen-2002909258509?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003505630273",
+      "title": "Horti Sallustiani",
+      "description": "",
+      "startDate": "2026-12-21T00:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194102823%2F26019430927%2F1%2Foriginal.20260922-141749?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.364&fp-y=0.049&s=e9d493665579c5d4aaa40ba3595330f1",
+      "url": "https://www.eventbrite.it/e/horti-sallustiani-tickets-2002068485735?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004917403926",
+      "title": "Natale Comedy Show: Umbria vs Marche",
+      "description": "",
+      "startDate": "2026-12-23T21:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "In esaurimento",
+        "city": "Spello",
+        "region": "Umbria",
+        "province": "Spello"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199076314%2F259952004930%2F1%2Foriginal.20261202-180150?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.066&s=e7f0a2792c963a05258b9bfe259def7a",
+      "url": "https://www.eventbrite.com/e/biglietti-natale-comedy-show-umbria-vs-marche-2004917403926?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005405913070",
+      "title": "Presepe Vivente - Bevagna",
+      "description": "",
+      "startDate": "2026-12-27T16:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Bevagna - Centro Storico",
+        "city": "Bevagna",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197927542%2F1317917663583%2F1%2Foriginal.20261113-162556?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9d3a4815f89ec9fddb064b7f3a8a7518",
+      "url": "https://www.eventbrite.it/e/presepe-vivente-bevagna-tickets-2005405913070?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005515525925",
+      "title": "La Sabina Commedia",
+      "description": "",
+      "startDate": "2026-12-30T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Comunale \"Flavio Vespasiano\"",
+        "city": "Rieti",
+        "region": "Lazio",
+        "province": "Rieti"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198986649%2F3022383362222%2F1%2Foriginal.20261201-140312?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=81%2C0%2C872%2C436&s=7ecfdbdc331c0c8f27ca8a68a66fa35a",
+      "url": "https://www.eventbrite.com/e/la-sabina-commedia-tickets-2005515525925?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
