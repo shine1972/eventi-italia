@@ -1,23 +1,167 @@
 {
-  "updated": "2026-12-22T12:29:05.893068+00:00",
-  "count": 441,
+  "updated": "2026-12-23T12:07:22.350961+00:00",
+  "count": 492,
   "events": [
     {
-      "id": "Eventbrite-2005819829104",
-      "title": "Scuola di Magia - Laboratorio Gagliardetti delle Case",
+      "id": "Eventbrite-2005270868147",
+      "title": "FareTurismo 2027",
       "description": "",
       "startDate": "",
       "endDate": null,
       "location": {
         "name": "",
-        "address": "sabato alle 14:00 + altri 5",
-        "city": "Terni",
-        "region": "Umbria",
-        "province": "Terni"
+        "address": "mar 2 mar, 10:00",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
       },
-      "category": "Family And Education",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199089961%2F799590877543%2F1%2Foriginal.20261202-205940?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=15fa6e57b8723cbe31d89750af4afe13",
-      "url": "https://www.eventbrite.it/e/scuola-di-magia-laboratorio-gagliardetti-delle-case-tickets-2005818965521?aff=ebdssbcitybrowse",
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198533887%2F145105090912%2F1%2Foriginal.20261123-143749?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50ed507debfeaea40d09c8dc96592cf8",
+      "url": "https://www.eventbrite.it/e/biglietti-fareturismo-2027-2005270868147?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005694833238",
+      "title": "BG&Partners - Creative & Audiovisual Conference 2027, Roma",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "mar 2 mar, 14:30",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Cinema & Media",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198988685%2F133624502431%2F1%2Foriginal.20261201-143607?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1774%2C887&s=7c50b995e4b7cfdf4fa1c219b986ab83",
+      "url": "https://www.eventbrite.it/e/biglietti-bgpartners-creative-audiovisual-conference-2027-roma-2005694833238?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005289347419",
+      "title": "14th Air Law Conference - Rome, 10 and 11 June 2027",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "gio 10 giu, 14:00 + altri 1",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Auto Boat And Air",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198669898%2F3022107741287%2F1%2Foriginal.20261125-095227?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f6e5fcd43a6a12e7a61b834cee05aea9",
+      "url": "https://www.eventbrite.com/e/14th-air-law-conference-rome-10-and-11-june-2027-tickets-2005289333377?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004003802319",
+      "title": "Drinking & Sightseeing in Rome - Scandalous Roman History",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "venerdÃ¬ alle 19:00 + altri 2",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196596566%2F1557579061593%2F1%2Foriginal.20261026-141515?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6bc09fce5eca85ad61d638bd584bc7a0",
+      "url": "https://www.eventbrite.it/e/drinking-sightseeing-in-rome-scandalous-roman-history-tickets-849364521147?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1993447709762",
+      "title": "ROME WINE TASTING EXPERIENCE WITH LOCAL CHARCUTERIE BOARD VISIT + FOOD&WINE",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "venerdÃ¬ alle 17:30 + altri 1",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187041439%2F230848723105%2F1%2Foriginal.20260616-163854?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d699be98f4d8267c0f0e6cee17644316",
+      "url": "https://www.eventbrite.it/e/rome-wine-tasting-experience-with-local-charcuterie-board-visit-foodwine-tickets-1992000368726?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2001823155947",
+      "title": "Discover Rome with an engaging city scavenger hunt by World City Trail!",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 07:00 + altri 5",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F885119153%2F2357713297203%2F1%2Foriginal.20241028-190635?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.005&fp-y=0.005&s=02d5b824221fff2bf169b220ed79863f",
+      "url": "https://www.eventbrite.sg/e/discover-rome-with-an-engaging-city-scavenger-hunt-by-world-city-trail-tickets-1063404925759?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2002242369827",
+      "title": "Il Regno di Babbo Natale - INGRESSO GRATUITO - magia per tutte le etÃ !",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "oggi alle 09:30 + altri 18",
+        "city": "Vetralla",
+        "region": "Lazio",
+        "province": "Vetralla"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194316558%2F226149691536%2F1%2Foriginal.20260924-204755?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.537&fp-y=0.619&s=3ca6aa7a50fb420f8aa827a32c0246de",
+      "url": "https://www.eventbrite.it/e/il-regno-di-babbo-natale-ingresso-gratuito-magia-per-tutte-le-eta-tickets-2002241998717?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005566979825",
+      "title": "IL GRANDE MISTERO DELL'UNIVERSO",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 16:00 + altri 8",
+        "city": "Acquasparta",
+        "region": "Umbria",
+        "province": "Acquasparta"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198826978%2F3022493865367%2F1%2Foriginal.20261128-141324?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.514&fp-y=0.506&s=77ae5ea65a615ca4b59d13615c77efd8",
+      "url": "https://www.eventbrite.com/e/il-grande-mistero-delluniverso-tickets-2005566931681?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005286140828",
+      "title": "Le orme dello Scorpione ovvero il mistero di palazzo Mauri",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "mer 30 dic, 16:00 + altri 4",
+        "city": "Spoleto",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Hobby & Tempo libero",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198674043%2F1548114600903%2F1%2Foriginal.20261125-113716?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.347&s=36e1198bf7e7769de8583f6715231b01",
+      "url": "https://www.eventbrite.it/e/biglietti-le-orme-dello-scorpione-ovvero-il-mistero-di-palazzo-mauri-2005285740631?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -39,6 +183,114 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2007021807253",
+      "title": "Canto di Natale (da Charles Dickens) 2026",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "ven 1 gen, 20:30 + altri 6",
+        "city": "Anagni",
+        "region": "Lazio",
+        "province": "Anagni"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199936030%2F1471235991503%2F1%2Foriginal.20261216-222412?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.489&fp-y=0.478&s=e206b309b84c8cb761816b443d40d229",
+      "url": "https://www.eventbrite.it/e/canto-di-natale-da-charles-dickens-2026-tickets-2005755962076?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2001914070876",
+      "title": "Crack the codes of Perugia with our thrilling outdoor escape game!",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "oggi alle 07:00 + altri 86",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F957004613%2F2256710623213%2F1%2Foriginal.20250210-150747?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443813092781&fp-y=0.592317205379&s=ce3aca01cc3d12a97f6b6f2c27cd3b54",
+      "url": "https://www.eventbrite.sg/e/crack-the-codes-of-perugia-with-our-thrilling-outdoor-escape-game-tickets-1244948978909?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005693696839",
+      "title": "3Â° TRASIMENO HYBRID BATTLE",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "dom 18 apr, 09:30 + altri 2",
+        "city": "Castiglione del Lago",
+        "region": "Umbria",
+        "province": "Castiglione del Lago"
+      },
+      "category": "Sports And Fitness",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199464756%2F430254988980%2F1%2Foriginal.20261209-070737?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c61bfb63ace0757fc3aa7954146ea70c",
+      "url": "https://www.eventbrite.it/e/3-trasimeno-hybrid-battle-tickets-2005693686809?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2001513989221",
+      "title": "Discover Perugiaâs treasures with a scavenger hunt by World City Trail!",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "oggi alle 10:00 + altri 431",
+        "city": "Perugia",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F956999013%2F2256710623213%2F1%2Foriginal.20250210-150138?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464646426114&fp-y=0.640644342926&s=62d7287f94cb2445d2942f029650b8c4",
+      "url": "https://www.eventbrite.sg/e/discover-perugias-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-1244934636009?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1993465514015",
+      "title": "MYSTERY IN THE CITY - ROMA CON DELITTO",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 17:00 + altri 1",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Cinema & Media",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F525934029%2F207510544476%2F1%2Foriginal.20230531-100259?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C14%2C1200%2C600&s=2a3a940f167714dd8cc3f5f1486c39dd",
+      "url": "https://www.eventbrite.it/e/biglietti-mystery-in-the-city-roma-con-delitto-1982780367454?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005819829104",
+      "title": "Scuola di Magia - Laboratorio Gagliardetti delle Case",
+      "description": "",
+      "startDate": "",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "sabato alle 14:00 + altri 5",
+        "city": "Terni",
+        "region": "Umbria",
+        "province": "Terni"
+      },
+      "category": "Family And Education",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199089961%2F799590877543%2F1%2Foriginal.20261202-205940?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=15fa6e57b8723cbe31d89750af4afe13",
+      "url": "https://www.eventbrite.it/e/scuola-di-magia-laboratorio-gagliardetti-delle-case-tickets-2005818965521?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2005225407172",
       "title": "FIABORGO â La Luce Perduta di Serrone",
       "description": "",
@@ -54,24 +306,6 @@
       "category": "Altro",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198492750%2F3022055325930%2F1%2Foriginal.20261122-195719?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.493&fp-y=0.185&s=6a3a9b09397f5e12dd85210b5bc3b331",
       "url": "https://www.eventbrite.com/e/biglietti-fiaborgo-la-luce-perduta-di-serrone-2005225151407?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "Eventbrite-2007021807253",
-      "title": "Canto di Natale (da Charles Dickens) 2026",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "ven 1 gen, 20:30 + altri 13",
-        "city": "Anagni",
-        "region": "Lazio",
-        "province": "Anagni"
-      },
-      "category": "Arte & Cultura",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199936030%2F1471235991503%2F1%2Foriginal.20261216-222412?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.489&fp-y=0.478&s=e206b309b84c8cb761816b443d40d229",
-      "url": "https://www.eventbrite.it/e/canto-di-natale-da-charles-dickens-2026-tickets-2005755962076?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -111,24 +345,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Eventbrite-2001914066864",
-      "title": "Crack the codes of Perugia with our thrilling outdoor escape game!",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "sabato alle 07:00 + altri 5",
-        "city": "Perugia",
-        "region": "Umbria",
-        "province": "Perugia"
-      },
-      "category": "Viaggi & Outdoor",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F957004613%2F2256710623213%2F1%2Foriginal.20250210-150747?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443813092781&fp-y=0.592317205379&s=ce3aca01cc3d12a97f6b6f2c27cd3b54",
-      "url": "https://www.eventbrite.sg/e/crack-the-codes-of-perugia-with-our-thrilling-outdoor-escape-game-tickets-1244948978909?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
       "id": "Eventbrite-2004816017677",
       "title": "GIFTLANDino, Non Il Solito Regalo!",
       "description": "",
@@ -144,42 +360,6 @@
       "category": "Altro",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197972737%2F3021217476755%2F1%2Foriginal.20261114-104853?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=034b5e0e893d9682fb3d10dc27811374",
       "url": "https://www.eventbrite.it/e/giftlandino-non-il-solito-regalo-tickets-2004815850176?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "Eventbrite-2002242355785",
-      "title": "Il Regno di Babbo Natale - INGRESSO GRATUITO - magia per tutte le etÃ !",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "domani alle 09:30 + altri 33",
-        "city": "Vetralla",
-        "region": "Lazio",
-        "province": "Vetralla"
-      },
-      "category": "Comunita' & Tradizioni",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194316558%2F226149691536%2F1%2Foriginal.20260924-204755?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.537&fp-y=0.619&s=3ca6aa7a50fb420f8aa827a32c0246de",
-      "url": "https://www.eventbrite.it/e/il-regno-di-babbo-natale-ingresso-gratuito-magia-per-tutte-le-eta-tickets-2002241998717?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "Eventbrite-2005286831895",
-      "title": "Le orme dello Scorpione ovvero il mistero di palazzo Mauri",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "Fri, Dec 18, 4:00 PM + altri 19",
-        "city": "Spoleto",
-        "region": "Umbria",
-        "province": "Perugia"
-      },
-      "category": "Hobby & Tempo libero",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198674043%2F1548114600903%2F1%2Foriginal.20261125-113716?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.347&s=36e1198bf7e7769de8583f6715231b01",
-      "url": "https://www.eventbrite.it/e/biglietti-le-orme-dello-scorpione-ovvero-il-mistero-di-palazzo-mauri-2005285740631?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -237,24 +417,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Eventbrite-2001513890927",
-      "title": "Discover Perugiaâs treasures with a scavenger hunt by World City Trail!",
-      "description": "",
-      "startDate": "",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "oggi alle 13:00 + altri 528",
-        "city": "Perugia",
-        "region": "Umbria",
-        "province": "Perugia"
-      },
-      "category": "Viaggi & Outdoor",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F956999013%2F2256710623213%2F1%2Foriginal.20250210-150138?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464646426114&fp-y=0.640644342926&s=62d7287f94cb2445d2942f029650b8c4",
-      "url": "https://www.eventbrite.sg/e/discover-perugias-treasures-with-a-scavenger-hunt-by-world-city-trail-tickets-1244934636009?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
       "id": "Eventbrite-2001363289474",
       "title": "PRIMA DI RISPONDERE",
       "description": "",
@@ -288,6 +450,24 @@
       "category": "Arte & Cultura",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196446413%2F3018822842839%2F1%2Foriginal.20261023-145713?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.058&fp-y=0.496&s=c130131e36109806a3504172f2922e7c",
       "url": "https://www.eventbrite.it/e/biglietti-il-caso-collodi-spettacolo-teatrale--2003788996830?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006300580043",
+      "title": "An Epiphany Celebration",
+      "description": "",
+      "startDate": "2026-01-06T18:45:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Roma Â· Complesso e museo di Santa Francesca Romana",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Spiritualita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199487575%2F2564394120001%2F1%2Foriginal.20261209-155209?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=717ce798d5b2e4192c518f4ac871936a",
+      "url": "https://www.eventbrite.it/e/an-epiphany-celebration-tickets-2006300580043?aff=ebdssbdestsearch",
       "source": "Eventbrite"
     },
     {
@@ -399,6 +579,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2006730524017",
+      "title": "That's Amore",
+      "description": "",
+      "startDate": "2026-02-06T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "CittÃ Della Pieve",
+        "city": "CittÃ della Pieve",
+        "region": "Umbria",
+        "province": "CittÃ della Pieve"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://cdn.evbstatic.com/s3-build/perm_001/6ce389/django/images/logos/eb_orange_on_white_1200x630.png",
+      "url": "https://www.eventbrite.com/e/biglietti-thats-amore-2006730524017?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2005567087146",
       "title": "Palazzo Farnese di Caprarola â visita guidata",
       "description": "",
@@ -414,6 +612,42 @@
       "category": "Comunita' & Tradizioni",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198835294%2F214540343000%2F1%2Foriginal.20261128-185233?w=640&auto=format%2Ccompress&q=75&sharp=10&s=c1ff4d8d0f098be51d3e37c100e673ae",
       "url": "https://www.eventbrite.it/e/biglietti-palazzo-farnese-di-caprarola-visita-guidata-2005567087146?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003303826673",
+      "title": "IMA Europe Rome Event",
+      "description": "",
+      "startDate": "2026-02-11T09:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Palazzo Brancaccio",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Altro",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195678971%2F80027171125%2F1%2Foriginal.20261013-111256?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8ffd8b32a5d4b83cfba0e4198fbd902a",
+      "url": "https://www.eventbrite.co.uk/e/ima-europe-rome-event-tickets-2003303826673?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005530910942",
+      "title": "ADORIAMO â Worship Conference 2027",
+      "description": "",
+      "startDate": "2026-02-12T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Auditorium PDG Roma",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Spiritualita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198779280%2F303006010991%2F1%2Foriginal.20261127-110213?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=15be592c871978048f2355edbf4814b9",
+      "url": "https://www.eventbrite.com/e/biglietti-adoriamo-worship-conference-2027-2005530910942?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -435,6 +669,60 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2005478795062",
+      "title": "Une histoire Irlandaise (An Irish story)",
+      "description": "",
+      "startDate": "2026-02-12T19:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Lâinstitut Francais de Rome",
+        "city": "Rome",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198734527%2F959180751113%2F1%2Foriginal.20261126-104159?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e3b911925ffd598af77fdd228a1f945b",
+      "url": "https://www.eventbrite.fr/e/biglietti-une-histoire-irlandaise-an-irish-story-2005478795062?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005761369249",
+      "title": "DarkBuk - 13 Febbraio 2027, Sharivari, Roma",
+      "description": "",
+      "startDate": "2026-02-13T18:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Sharivari",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Hobby & Tempo libero",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199048525%2F3021444407226%2F1%2Foriginal.20261202-094542?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.024&fp-y=0.513&s=ae3034f8a818c4d6ccbd3e4b28e69cb9",
+      "url": "https://www.eventbrite.it/e/biglietti-darkbuk-13-febbraio-2027-sharivari-roma-2005761369249?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006916016831",
+      "title": "Concerto di Capodanno",
+      "description": "",
+      "startDate": "2026-03-05T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Comunale",
+        "city": "Todi",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199891742%2F3020038938333%2F1%2Foriginal.png?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=4573b265b98dfba61cdb14230ed730af",
+      "url": "https://www.eventbrite.it/e/biglietti-concerto-di-capodanno-2006916016831?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2004389271267",
       "title": "I TESORI DELLA MENTE",
       "description": "",
@@ -450,6 +738,60 @@
       "category": "Scienza & Tecnologia",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197498022%2F2501967773201%2F1%2Foriginal.20261107-172606?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.052&fp-y=0.494&s=a8c3416c8f2325d7fbee6ccfb04768aa",
       "url": "https://www.eventbrite.it/e/biglietti-i-tesori-della-mente-2004389271267?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1994750676972",
+      "title": "Wild Botanicals: Botanical Monoprinting Retreat in Umbria, Italy",
+      "description": "",
+      "startDate": "2026-03-07T16:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Villa LeMura - Holiday Villa,Events and Weddingsâ¦ Wellness retreats - Historic Residence in Italy",
+        "city": "Panicale",
+        "region": "Umbria",
+        "province": "Panicale"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189354038%2F3008749645614%2F1%2Foriginal.20260721-232410?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a911a4e686db3abf0d5d89c06ee5851d",
+      "url": "https://www.eventbrite.it/e/wild-botanicals-botanical-monoprinting-retreat-in-umbria-italy-tickets-1994750676972?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006920125119",
+      "title": "International Conference on Agriculture and Climate-Sensitive Farm Economic",
+      "description": "",
+      "startDate": "2026-03-12T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Hilton Garden Inn Rome Claridge",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199898154%2F3023778695660%2F1%2Foriginal.20261216-115239?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3ed548c8a9157c165692defcc2374547",
+      "url": "https://www.eventbrite.com/e/international-conference-on-agriculture-and-climate-sensitive-farm-economic-tickets-2006920125119?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1994002729842",
+      "title": "Open Day - Lauree Magistrali + Master + Dottorati di Ricerca",
+      "description": "",
+      "startDate": "2026-04-17T09:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "UniversitÃ LUMSA",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Family And Education",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189950661%2F2541661024511%2F1%2Foriginal.20260730-114429?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.267&fp-y=0.487&s=030543e0ee94d1175a216c94d4544f89",
+      "url": "https://www.eventbrite.it/e/biglietti-open-day-lauree-magistrali-master-dottorati-di-ricerca-1994002729842?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -3369,6 +3711,24 @@
       "source": "Eventi della Tuscia"
     },
     {
+      "id": "Eventbrite-2004644911895",
+      "title": "PolyNext Awards & Conference - 4th Edition | Dubai- 2027",
+      "description": "",
+      "startDate": "2026-12-01T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Rome",
+        "city": "Rome",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197669009%2F2142975219683%2F1%2Foriginal.20261110-103424?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.015&fp-y=0.447&s=ab6de453a575ded8a2050c0f58bacebb",
+      "url": "https://www.eventbrite.ca/e/polynext-awards-conference-4th-edition-dubai-2027-tickets-2004644911895?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2004660249771",
       "title": "FUTURAMA - Semi di cittÃ possibili",
       "description": "",
@@ -3574,7 +3934,7 @@
       "endDate": null,
       "location": {
         "name": "",
-        "address": "Teatro del Pavone",
+        "address": "In esaurimento",
         "city": "Perugia",
         "region": "Umbria",
         "province": "Perugia"
@@ -3852,6 +4212,24 @@
       "category": "Arte & Cultura",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189875019%2F220267506464%2F1%2Foriginal.20260729-134602?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f660a654ff08de4caf7ff27bf978c608",
       "url": "https://www.eventbrite.it/e/tiktok-tac-il-risveglio-del-principe-tickets-1995922634328?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006922795105",
+      "title": "Hodie Christus natus est! â The Choir of the Cathedral of the Madeleine",
+      "description": "",
+      "startDate": "2026-12-04T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Chiesa di Sant'Ignazio di Loyola",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199900753%2F2992391142084%2F1%2Foriginal.20261216-130040?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.502&fp-y=0.041&s=2dbfb161dc70a20ccfd0a1d3fe027c63",
+      "url": "https://www.eventbrite.com/e/biglietti-hodie-christus-natus-est-the-choir-of-the-cathedral-of-the-madeleine-2006922795105?aff=ebdssbcitybrowsenightlife",
       "source": "Eventbrite"
     },
     {
@@ -5457,6 +5835,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-1991539189326",
+      "title": "VESTA 2027 - IL NETWORK DEL LAVORO DI CURA E ASSISTENZA ALLA PERSONA",
+      "description": "",
+      "startDate": "2026-12-13T10:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Centro Congressi Auditorium della Tecnica",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Business",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186576109%2F3004847700867%2F1%2Foriginal.20260610-093219?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1696330194864e0be84a02bc150f8c34",
+      "url": "https://www.eventbrite.it/e/vesta-2027-il-network-del-lavoro-di-cura-e-assistenza-alla-persona-tickets-1991539189326?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Zero-8825678995570772932",
       "title": "Lenta Mente",
       "description": "La domenica del Magma scorre elettronica con il live di Francesco Chirico e i dj set di SDR e della Lentamente crew.",
@@ -5475,14 +5871,14 @@
       "source": "Zero"
     },
     {
-      "id": "Eventbrite-2002732672335",
+      "id": "Eventbrite-2002732749566",
       "title": "Frascati Wine Tasting & Food Pairing Experience in the Old Town",
       "description": "",
       "startDate": "2026-12-14T00:00:00",
       "endDate": null,
       "location": {
         "name": "",
-        "address": "oggi alle 18:00 + altri 89",
+        "address": "oggi alle 18:00 + altri 21",
         "city": "Frascati",
         "region": "Lazio",
         "province": "Frascati"
@@ -5581,6 +5977,24 @@
       "image": "https://www.eventidellatuscia.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-28-at-15.33.51-716x1024.jpeg",
       "url": "https://www.eventidellatuscia.it/20-dicembre-2026-castel-santelia-sol-invictus-tutto-pronto-per-il-reading-misteri-dinverno-2-2/",
       "source": "Eventi della Tuscia"
+    },
+    {
+      "id": "Eventbrite-2006613636403",
+      "title": "Giorgia Fiorella \"Call me sweetly\" firmacopie 15 gennaio 2027",
+      "description": "",
+      "startDate": "2026-12-15T16:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Borri Books",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Hobby & Tempo libero",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200048108%2F1929307724143%2F1%2Foriginal.20261218-174418?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C544%2C1400%2C700&s=05f5c578afdbcf1e1dbee0f4fa127af5",
+      "url": "https://www.eventbrite.com/e/biglietti-giorgia-fiorella-call-me-sweetly-firmacopie-15-gennaio-2027-2006613636403?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
     },
     {
       "id": "Eventbrite-2006489118968",
@@ -5943,6 +6357,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2003542723219",
+      "title": "CONCERTO \"LET IT BEER\" ROMA",
+      "description": "",
+      "startDate": "2026-12-16T21:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "LET IT BEER",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199539878%2F2836167277791%2F1%2Foriginal.20261210-095542?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.542&fp-y=0.218&s=fea21bd5aa6364d51417582128ed7c79",
+      "url": "https://www.eventbrite.it/e/concerto-let-it-beer-roma-tickets-2003542723219?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Zero-2228720628617377219",
       "title": "Samuele Cyma",
       "description": "Il musicista e produttore romano continua a presentare il nuovo album \"AURA Impossibile\" per Pluma Dischi/Kosmica Dischi, anche questa sera in full band con Michele Mariola, Giovanni Iacovella e Federico D'Angelo. In apertura il live di Doglie Blu.",
@@ -6069,6 +6501,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2005567065080",
+      "title": "Palazzo Chigi ad Ariccia â visita guidata",
+      "description": "",
+      "startDate": "2026-12-17T11:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Ingresso di Palazzo Chigi",
+        "city": "Ariccia",
+        "region": "Lazio",
+        "province": "Ariccia"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198831962%2F214540343000%2F1%2Foriginal.20261128-171005?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b3e8eb815800920c45dafa3531b8e632",
+      "url": "https://www.eventbrite.it/e/biglietti-palazzo-chigi-ad-ariccia-visita-guidata-2005567065080?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2006011009931",
       "title": "Passeggiata fotografica per i mercati di Roma - TheListARD Collective",
       "description": "",
@@ -6102,24 +6552,6 @@
       "category": "Scienza & Tecnologia",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198749840%2F250205091817%2F1%2Foriginal.20261126-163125?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.042&fp-y=0.495&s=396ed15ec8186750a3452b46a57a67ef",
       "url": "https://www.eventbrite.it/e/materia-futura-bioeconomia-50-e-limpresa-di-domani-tickets-2005397415654?aff=ebdssbcitybrowse",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "Eventbrite-2005567065080",
-      "title": "Palazzo Chigi ad Ariccia â visita guidata",
-      "description": "",
-      "startDate": "2026-12-17T11:00:00",
-      "endDate": null,
-      "location": {
-        "name": "",
-        "address": "Ingresso di Palazzo Chigi",
-        "city": "Ariccia",
-        "region": "Lazio",
-        "province": "Ariccia"
-      },
-      "category": "Comunita' & Tradizioni",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198831962%2F214540343000%2F1%2Foriginal.20261128-171005?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b3e8eb815800920c45dafa3531b8e632",
-      "url": "https://www.eventbrite.it/e/biglietti-palazzo-chigi-ad-ariccia-visita-guidata-2005567065080?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -6174,6 +6606,24 @@
       "category": "Scienza & Tecnologia",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198557080%2F187229025731%2F1%2Foriginal.20261123-195947?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.017&fp-y=0.476&s=1b5357c1e1b5ee0a69b4ff2a206fe46f",
       "url": "https://www.eventbrite.it/e/biglietti-techdojo-20-2026-natale-tech-2001558878486?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1982396757065",
+      "title": "4th Annual International Symposium on Sex Therapy",
+      "description": "",
+      "startDate": "2026-12-17T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Via Cavour, 213/M",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Salute & Benessere",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181375099%2F1061572027753%2F1%2Foriginal.20260403-153154?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=14b615f4fb6e7e6942f3640c5e592678",
+      "url": "https://www.eventbrite.com/e/4th-annual-international-symposium-on-sex-therapy-registration-1982396757065?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     },
     {
@@ -7545,6 +7995,276 @@
       "source": "Eventi della Tuscia"
     },
     {
+      "id": "Eventbrite-2007206030269",
+      "title": "Gio DeCaprio Live!",
+      "description": "",
+      "startDate": "2026-12-22T21:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Arciliuto Jazz Club & Restaurant",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200029495%2F2327450943273%2F1%2Foriginal.20261218-110613?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=61b1365037bcbc72e0616d9683e0c400",
+      "url": "https://www.eventbrite.it/e/gio-decaprio-live-registration-2007206030269?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006920672757",
+      "title": "CORSA NATALIZIA â BTS x LBM",
+      "description": "",
+      "startDate": "2026-12-23T08:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sports And Fitness",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199899205%2F1592406559393%2F1%2Foriginal.20261216-121806?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.508&fp-y=0.592&s=86f53850cf76dbdc8264815242fecce8",
+      "url": "https://www.eventbrite.it/e/corsa-natalizia-bts-x-lbm-tickets-2006920672757?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006916655742",
+      "title": "Domenica 27 Dicembre allenati con noi a Villa Borghese!",
+      "description": "",
+      "startDate": "2026-12-23T09:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Casa del Cinema",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199962961%2F347175196041%2F1%2Foriginal.20261217-102212?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=85679197a5e6fef0e19f27ee806c45f9",
+      "url": "https://www.eventbrite.it/e/domenica-27-dicembre-allenati-con-noi-a-villa-borghese-tickets-2006916655742?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1992446250370",
+      "title": "Matcha + Meetup: Rome | Film + Music Industry Monthly Mingle",
+      "description": "",
+      "startDate": "2026-12-23T13:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Cafe of the Month",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Cinema & Media",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187319385%2F2590974569761%2F1%2Foriginal.20260620-153835?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ffcb53d4b48c428f39e262f91c39c49c",
+      "url": "https://www.eventbrite.com/e/matcha-meetup-rome-film-music-industry-monthly-mingle-tickets-1992446057794?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003239916516",
+      "title": "Roma dei Tarocchi: un viaggio tra Arcani, Magia ed esoterismo",
+      "description": "",
+      "startDate": "2026-12-23T15:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Piazza del Campidoglio, 00186 Roma RM, Italia",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200306367%2F2266723032883%2F1%2Foriginal.20261223-114553?w=640&auto=format%2Ccompress&q=75&sharp=10&s=541c2e51603dab2ad59154c6ff32602d",
+      "url": "https://www.eventbrite.it/e/roma-dei-tarocchi-un-viaggio-tra-arcani-magia-ed-esoterismo-tickets-1998635763370?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2007563766267",
+      "title": "Diffusa est Gratia",
+      "description": "",
+      "startDate": "2026-12-23T17:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200207828%2F251144761783%2F1%2Foriginal.20261221-141845?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.274&fp-y=0.546&s=9fd4811287ab19e6fc20a217aa36b818",
+      "url": "https://www.eventbrite.it/e/diffusa-est-gratia-tickets-2007563766267?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003545380166",
+      "title": "DESIRÃE SCUCCUGLIA - Danze, Popoli, IdentitÃ",
+      "description": "",
+      "startDate": "2026-12-23T17:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Palazzo Giannotti",
+        "city": "Tuscania",
+        "region": "Lazio",
+        "province": "Viterbo"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195998953%2F2296760513643%2F1%2Foriginal.20261017-122828?crop=focalpoint&fit=crop&w=320&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.383&fp-y=0.461&s=283bbdfe4f868af5ce61c5293ed23f80",
+      "url": "https://www.eventbrite.it/e/desiree-scuccuglia-danze-popoli-identita-tickets-2003545380166?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003261983519",
+      "title": "GOSPEL A ROMA - 5Âª edizione",
+      "description": "",
+      "startDate": "2026-12-23T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Spiritualita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195554160%2F2510906992761%2F1%2Foriginal.20261011-174407?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7d43c178f86495c998f3d4e11e558785",
+      "url": "https://www.eventbrite.com/e/biglietti-gospel-a-roma-5a-edizione-2003261983519?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006055187066",
+      "title": "Tour Del Mistero Roma - Le Ombre della cittÃ Eterna",
+      "description": "",
+      "startDate": "2026-12-23T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Castel Sant'Angelo",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Viaggi & Outdoor",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186387957%2F3004591722474%2F1%2Foriginal.20260608-095811?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.274&s=c5a4daf6adb71ce6b7bb0703a71aad3b",
+      "url": "https://www.eventbrite.com/e/tour-del-mistero-roma-le-ombre-della-citta-eterna-tickets-1991355625281?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006927868279",
+      "title": "TURN UP THE FESTIVE | W LOUNGE FESTIVE APERITIVO",
+      "description": "",
+      "startDate": "2026-12-23T18:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199909269%2F885846177513%2F1%2Foriginal.20261216-153246?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd5e4a5360a9dbff92c4806a125240b9",
+      "url": "https://www.eventbrite.it/e/turn-up-the-festive-w-lounge-festive-aperitivo-tickets-2006927868279?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006966408554",
+      "title": "Spettacolo \"Natale a.C.\" di Gian Marco D'Eusebi, in arte Azzykky",
+      "description": "",
+      "startDate": "2026-12-23T18:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "oggi alle 18:30",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199914284%2F287878944600%2F1%2Foriginal.20261216-164301?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.475&fp-y=0.299&s=9841a225080dce2b6a170465432b1099",
+      "url": "https://www.eventbrite.it/e/spettacolo-natale-ac-di-gian-marco-deusebi-in-arte-azzykky-tickets-2006966408554?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2007243960720",
+      "title": "Inediti fugaci. Otto sguardi, otto scritture",
+      "description": "",
+      "startDate": "2026-12-23T19:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "In esaurimento",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200045230%2F256814985439%2F1%2Foriginal.20261218-165348?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2b6c163ee6c4b0e78743710def2504c",
+      "url": "https://www.eventbrite.it/e/inediti-fugaci-otto-sguardi-otto-scritture-tickets-2007243960720?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-1979831891483",
+      "title": "Foodies + New Friends: Rome | 20âs Edition",
+      "description": "",
+      "startDate": "2026-12-23T19:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Restaurant of the Week",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172545319%2F2806116937641%2F1%2Foriginal.20251208-184612?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3d178a018fb3fd2b733c0607fb8bb066",
+      "url": "https://www.eventbrite.com/e/foodies-new-friends-rome-20s-edition-tickets-1979831818264?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005598494085",
+      "title": "The Jive Dive! â Pieri & his one night stands",
+      "description": "",
+      "startDate": "2026-12-23T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198895687%2F1029172205553%2F1%2Foriginal.20261130-075114?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=335e6b47e4500450a5aa7c0e5b9a14fd",
+      "url": "https://www.eventbrite.it/e/the-jive-dive-pieri-his-one-night-stands-tickets-2005598494085?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005637734454",
+      "title": "Roma Swing Orchestra - Christmas Show",
+      "description": "",
+      "startDate": "2026-12-23T20:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Musica",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198915256%2F161717110720%2F1%2Foriginal.20261130-145345?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=0.063&s=0bd17bc2c7bcd9b71e876b35cbdbd492",
+      "url": "https://www.eventbrite.it/e/roma-swing-orchestra-christmas-show-tickets-2005637734454?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2006490502105",
       "title": "ORCHESTRA DA CAMERA DI PERUGIA ed ETTORE PAGANO, violoncello",
       "description": "",
@@ -7552,14 +8272,14 @@
       "endDate": null,
       "location": {
         "name": "",
-        "address": "Sala dei Notari",
+        "address": "Le vendite finiranno presto",
         "city": "Perugia",
         "region": "Umbria",
         "province": "Perugia"
       },
-      "category": "Comunita' & Tradizioni",
+      "category": "Musica",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199611461%2F3007570475803%2F1%2Foriginal.20261211-103927?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.179&s=52d61c722137830a4ed336f817d9c610",
-      "url": "https://www.eventbrite.com/e/orchestra-da-camera-di-perugia-ed-ettore-pagano-violoncello-tickets-2006490502105?aff=ebdssbcitybrowse",
+      "url": "https://www.eventbrite.com/e/orchestra-da-camera-di-perugia-ed-ettore-pagano-violoncello-tickets-2006490502105?aff=ebdssbcitybrowsenightlife",
       "source": "Eventbrite"
     },
     {
@@ -7581,6 +8301,24 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2007053888208",
+      "title": "Standando Malissimo - SECONDO TURNO",
+      "description": "",
+      "startDate": "2026-12-23T22:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199958759%2F1168740230433%2F1%2Foriginal.20261217-085528?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=3406ad8b484afe8b3cb548555e9777cf",
+      "url": "https://www.eventbrite.com/e/standando-malissimo-secondo-turno-tickets-2007053888208?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Zero-1930507247083426084",
       "title": "Disbieco w/ LINBO + Hiverne",
       "description": "Elettronica sbilenca e rumorosa sull'asse Roma-Milano.",
@@ -7597,6 +8335,24 @@
       "image": "https://cdn.zero.eu/uploads/2026/11/0032903732_10.jpg",
       "url": "https://zero.eu/it/eventi/386189-disbieco-w-linbo-hiverne,roma/",
       "source": "Zero"
+    },
+    {
+      "id": "Eventbrite-2007203307124",
+      "title": "Biglietto riffa natalizia - PolpoSingalong XMAS 2026",
+      "description": "",
+      "startDate": "2026-12-23T22:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Festivita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F919746123%2F1942208542123%2F1%2Foriginal.20241218-170827?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=938d578dce77870730723cfeca605627",
+      "url": "https://www.eventbrite.com/e/biglietti-biglietto-riffa-natalizia-polposingalong-xmas-2026-2007203307124?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
     },
     {
       "id": "Zero-6333900067703744081",
@@ -7617,25 +8373,25 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-3602973902084843969",
-      "title": "Colazione dei Campioni",
-      "description": "Confermatissima anche per il 2026 la viglia di Natale da Vigneto con bollicine, vini, ostriche, i cocktail di Matteo Zanotto.",
-      "startDate": "2026-12-24T12:00:00+00:00",
-      "endDate": "2026-12-24T19:00:00+00:00",
+      "id": "Eventbrite-2007445286892",
+      "title": "HOT X BAILE XMAS EDITION",
+      "description": "",
+      "startDate": "2026-12-23T23:30:00",
+      "endDate": null,
       "location": {
-        "name": "Vigneto",
-        "address": "Piazza dei Condottieri , 26/27, 00176, Roma",
+        "name": "",
+        "address": "Le vendite finiranno presto",
         "city": "Roma",
         "region": "Lazio",
         "province": "Roma"
       },
-      "category": "Eventi & Cultura",
-      "image": "https://cdn.zero.eu/uploads/2026/12/images-2-1-e1797849871904.jpg",
-      "url": "https://zero.eu/it/eventi/388146-colazione-dei-campioni,roma/",
-      "source": "Zero"
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200161833%2F2347989342683%2F1%2Foriginal.20261220-124102?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a52e99ad8fdc234cc4a8367f5eb99243",
+      "url": "https://www.eventbrite.com/e/hot-x-baile-xmas-edition-tickets-2007445286892?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
     },
     {
-      "id": "Zero-3778274551882621822",
+      "id": "Zero-4482542058564993444",
       "title": "Brunch di Natale",
       "description": "Ultimi spuntini e balli prima di sedersi a tavola per il cenone. Selezioni musicali a cura di Nic Casalino e Colas.",
       "startDate": "2026-12-24T12:00:00+00:00",
@@ -7653,7 +8409,25 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-2317459897134471422",
+      "id": "Zero-2338933243827134571",
+      "title": "Colazione dei Campioni",
+      "description": "Confermatissima anche per il 2026 la viglia di Natale da Vigneto con bollicine, vini, ostriche, i cocktail di Matteo Zanotto.",
+      "startDate": "2026-12-24T12:00:00+00:00",
+      "endDate": "2026-12-24T19:00:00+00:00",
+      "location": {
+        "name": "Vigneto",
+        "address": "Piazza dei Condottieri , 26/27, 00176, Roma",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Eventi & Cultura",
+      "image": "https://cdn.zero.eu/uploads/2026/12/images-2-1-e1797849871904.jpg",
+      "url": "https://zero.eu/it/eventi/388146-colazione-dei-campioni,roma/",
+      "source": "Zero"
+    },
+    {
+      "id": "Zero-1709796600726298441",
       "title": "Nozoo Xmas Affair",
       "description": "Ammucchiata natalizia per la crew del fu Goa. Line-up delle grandi occasioni con Nicolas Lutz, Marcolino, GNMR, Fabrizio Sala, Valerio Della Notte, Danae, ORU, Frieda.",
       "startDate": "2026-12-25T18:00:00+00:00",
@@ -7671,7 +8445,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-801612763838704030",
+      "id": "Zero-7157678243617291613",
       "title": "Yokho Tribe w/ Tiger &#038; Woods",
       "description": "Natale a San Lorenzo con la mitica combo tutta romana formata da Delphi e Passarani.",
       "startDate": "2026-12-25T22:30:00+00:00",
@@ -7689,7 +8463,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-2832899291088818102",
+      "id": "Zero-4883543645544062002",
       "title": "A Techno Christmas w/ Philippa Pacho",
       "description": "Rebel Rebel vi concia per le feste ospitando per la prima volta a Roma la dj svedese di base a Berlino. In line-up anche Giorgio Gigli b2b Zero e Gattonero b2b LPLPLP.",
       "startDate": "2026-12-25T23:00:00+00:00",
@@ -7707,7 +8481,43 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-6124096997577353623",
+      "id": "Eventbrite-2004815645564",
+      "title": "Presepe Vivente - Bevagna",
+      "description": "",
+      "startDate": "2026-12-26T16:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Bevagna",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Comunita' & Tradizioni",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197927542%2F1317917663583%2F1%2Foriginal.20261113-162556?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9d3a4815f89ec9fddb064b7f3a8a7518",
+      "url": "https://www.eventbrite.it/e/presepe-vivente-bevagna-tickets-2004815645564?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2003261983519",
+      "title": "GOSPEL A ROMA - 5Âª edizione",
+      "description": "",
+      "startDate": "2026-12-26T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Spiritualita'",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195554160%2F2510906992761%2F1%2Foriginal.20261011-174407?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7d43c178f86495c998f3d4e11e558785",
+      "url": "https://www.eventbrite.com/e/biglietti-gospel-a-roma-5a-edizione-2003261983519?aff=ebdssbdestsearch",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Zero-8386126418227794476",
       "title": "Rhizome Talk: Ascolti 2026",
       "description": "Fabrizio Montini e Chiara Colli (Battiti) si confrontano sugli album dell'anno, con una playlist \"dialogata\".",
       "startDate": "2026-12-26T19:00:00+00:00",
@@ -7725,7 +8535,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-998787806927319137",
+      "id": "Zero-809654624057431115",
       "title": "scivoliiii w/ Autumns",
       "description": "Per il suo tradizionale appuntamento di Santo Stefano scivoliiii ospita il progetto di Belfast, tra elettronica, EBM e post-punk. Prima e dopo dj set con Portamento, Rosa Methol e Lali.",
       "startDate": "2026-12-26T22:00:00+00:00",
@@ -7743,7 +8553,7 @@
       "source": "Zero"
     },
     {
-      "id": "Zero-7426993435551533753",
+      "id": "Zero-1589896608408228481",
       "title": "Maximillian I°",
       "description": "Distorsioni cosmiche direttamente dalle scorribande noise della Borgata Boredom per la presentazione del nuovo album \"OMAGGIO AZIENDALE\". A seguire selezioni a cura di DJ TANTO STEFANO aka Stefano Rosti ( Legno) ed Espropriazione Estatica ( Marta de Pascalis / Demented Burrocacao).",
       "startDate": "2026-12-26T22:30:00+00:00",
@@ -7779,7 +8589,7 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Zero-3408402727579342078",
+      "id": "Zero-7335256797727720240",
       "title": "Capodaje",
       "description": "Torna la festa di fine anno del Municipio Roma VIII arriva a Garbatella con il live di Giancane (alle 18:00), la presentazione del libro \"La guida del Gambero Moscio\" pubblicato dal musicista stesso per Momo Edizioni (alle 16:30) e tante altre attività a partire dalla tarda mattinata.",
       "startDate": "2026-12-27T12:00:00+00:00",
@@ -7815,7 +8625,25 @@
       "source": "Eventbrite"
     },
     {
-      "id": "Zero-1385239594009985691",
+      "id": "Eventbrite-1999979665016",
+      "title": "11th Edition of World Congress on Infectious Diseases (Infection 2027)",
+      "description": "",
+      "startDate": "2026-12-28T09:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Hotel NH Roma Villa Carpegna",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Scienza & Tecnologia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192858290%2F1797525581583%2F1%2Foriginal.20260907-061217?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5291242986c6722b7d29d49a0c42af4b",
+      "url": "https://www.eventbrite.com/e/11th-edition-of-world-congress-on-infectious-diseases-infection-2027-tickets-1999979665016?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Zero-112117248415036082",
       "title": "FUBAR — Fucked Up Beyond All Recognition",
       "description": "Ultimo appuntamento dell’anno per o-mag: una serata di letture performative e musica che chiude le attività legate a \"ISSUE_0 – Enter into Dialogue with Timothy Morton\".",
       "startDate": "2026-12-28T20:00:00+00:00",
@@ -7887,6 +8715,78 @@
       "source": "Eventbrite"
     },
     {
+      "id": "Eventbrite-2003830773786",
+      "title": "RENT â Il Musical",
+      "description": "",
+      "startDate": "2026-12-31T17:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Teatro Francesco Torti",
+        "city": "Bevagna",
+        "region": "Umbria",
+        "province": "Perugia"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196613044%2F1317917663583%2F1%2Foriginal.20261026-171731?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63d8d4fea0294215b2da53e2f3bc05da",
+      "url": "https://www.eventbrite.it/e/biglietti-rent-il-musical-2003830773786?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006078526876",
+      "title": "CAPODANNO AL VINIFICIO | DOPOCENA",
+      "description": "",
+      "startDate": "2026-12-31T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "In esaurimento",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199351935%2F291481180972%2F1%2Foriginal.20261207-182846?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.099&s=b2b92df6e1a225350b9fe2f9009e7041",
+      "url": "https://www.eventbrite.it/e/capodanno-al-vinificio-dopocena-tickets-2006078526876?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2005374990580",
+      "title": "Vizi & VirtÃ¹ - Cenone di Capodanno 2026-27 all'Hotel Ripa Roma",
+      "description": "",
+      "startDate": "2026-12-31T20:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Le vendite finiranno presto",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Sagre & Enogastronomia",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198594314%2F212117246229%2F1%2Foriginal.20261124-091108?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=55fdf8cf9e9d204653a576345f09893c",
+      "url": "https://www.eventbrite.it/e/vizi-virtu-cenone-di-capodanno-2026-27-allhotel-ripa-roma-tickets-2005374990580?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2006251443073",
+      "title": "MALEDETTO CAPODANNO â¢ Ostello Bello Roma Colosseo",
+      "description": "",
+      "startDate": "2026-12-31T20:30:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "Ostello Bello Roma Colosseo - Hostel and Bar",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Altro",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199537835%2F646490957853%2F1%2Foriginal.20261210-090356?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4967823ba8142d5e2d8cb16bbb529b3f",
+      "url": "https://www.eventbrite.it/e/biglietti-maledetto-capodanno-ostello-bello-roma-colosseo-2006251443073?aff=ebdssbcitybrowsenightlife",
+      "source": "Eventbrite"
+    },
+    {
       "id": "Eventbrite-2005864222887",
       "title": "Capodanno 2027. NYE at Together Mansion",
       "description": "",
@@ -7894,14 +8794,14 @@
       "endDate": null,
       "location": {
         "name": "",
-        "address": "Roma Â· Together",
+        "address": "In esaurimento",
         "city": "Roma",
         "region": "Lazio",
         "province": "Roma"
       },
       "category": "Festivita'",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F656635599%2F163010522667%2F1%2Foriginal.20231211-142318?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C80%2C1920%2C960&s=b77ba8c8cdfc3e10391039c4952d8607",
-      "url": "https://www.eventbrite.it/e/biglietti-capodanno-2027-nye-at-together-mansion-2005864222887?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.it/e/biglietti-capodanno-2027-nye-at-together-mansion-2005864222887?aff=ebdssbcitybrowsenightlife",
       "source": "Eventbrite"
     },
     {
@@ -7938,6 +8838,24 @@
       "category": "Viaggi & Outdoor",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F881502033%2F26019430927%2F1%2Foriginal.20241023-131331?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C31%2C1000%2C500&s=ec525c894d0b8a8094b475af3a95eb07",
       "url": "https://www.eventbrite.it/e/visita-casa-lammonite-a-campagnano-tickets-1056629470189?aff=ebdssbcitybrowse",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "Eventbrite-2004524142671",
+      "title": "Burlesque & Drag Queen Cabaret in Rome",
+      "description": "",
+      "startDate": "2055-12-23T00:00:00",
+      "endDate": null,
+      "location": {
+        "name": "",
+        "address": "venerdÃ¬ alle 22:30 + altri 1",
+        "city": "Roma",
+        "region": "Lazio",
+        "province": "Roma"
+      },
+      "category": "Arte & Cultura",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197496909%2F1557579061593%2F1%2Foriginal.20261107-170010?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a6122a503a7539375bd195b99234c910",
+      "url": "https://www.eventbrite.it/e/burlesque-drag-queen-cabaret-in-rome-tickets-2004524055410?aff=ebdssbcitybrowse",
       "source": "Eventbrite"
     }
   ]
